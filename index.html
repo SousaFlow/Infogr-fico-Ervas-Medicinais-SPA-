@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infográfico: O Poder dos Produtos Naturais para Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8f9fa;
+            color: #001219;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .text-balance {
+            text-wrap: balance;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            top: 1.25rem;
+            left: -0.45rem;
+            width: 0.875rem;
+            height: 0.875rem;
+            border-radius: 9999px;
+            background-color: #e9d8a6;
+            border: 2px solid #0a9396;
+        }
+        .section-title {
+            color: #005f73;
+            font-weight: 700;
+        }
+        .card {
+            background-color: white;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            padding: 1.5rem;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -2px rgb(0 0 0 / 0.1);
+        }
+        .accent-bg {
+            background-color: #005f73;
+        }
+        .accent-text {
+            color: #e9d8a6;
+        }
+        .highlight-text {
+            color: #0a9396;
+        }
+        .warning-card {
+            background-color: #fff1f2;
+            border-left: 5px solid #ef4444;
+        }
+        .efficacy-table th, .efficacy-table td {
+            padding: 0.75rem;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: left;
+        }
+        .efficacy-table th {
+            background-color: #f0f0f0;
+            font-weight: 600;
+            color: #001219;
+        }
+        .efficacy-table tbody tr:last-child td {
+            border-bottom: none;
+        }
+        .efficacy-table tbody tr:hover {
+            background-color: #f5f5f5;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <header class="accent-bg text-white py-12 px-4 relative">
+        <div class="max-w-7xl mx-auto flex flex-col items-center justify-center text-center">
+            <h1 class="text-4xl md:text-5xl font-bold accent-text text-balance">O Guia Definitivo de Produtos Naturais para Performance</h1>
+            <p class="mt-4 text-lg max-w-3xl mx-auto text-balance">Um infográfico interativo sobre como produtos naturais podem otimizar o ganho de massa muscular, energia e controle de estresse, com base em evidências científicas.</p>
+            <div class="mt-8 flex flex-col items-center">
+                <img src="https://i.ibb.co/B2TjgnRT/IMG-4228.jpg" alt="Foto de Perfil" class="w-28 h-28 rounded-full border-4 border-white shadow-lg object-cover">
+                <a href="https://www.linkedin.com/in/edsonfabiosousa/" target="_blank" class="mt-4 inline-block bg-blue-700 text-white font-bold py-2 px-4 rounded-full shadow-md hover:bg-blue-800 transition duration-300 text-sm">🔗 Conecte-se no LinkedIn</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-8">
+
+        <section id="pillars" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Os Pilares do Desempenho Físico</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+                <div class="card">
+                    <div class="text-6xl mb-4 highlight-text">🏋️</div>
+                    <h3 class="text-2xl font-bold mb-2">Ganho de Massa Muscular</h3>
+                    <p class="text-gray-600">Suplementos que apoiam a síntese proteica, força e recuperação.</p>
+                </div>
+                <div class="card">
+                    <div class="text-6xl mb-4 highlight-text">⚡️</div>
+                    <h3 class="text-2xl font-bold mb-2">Energia e Disposição</h3>
+                    <p class="text-gray-600">Compostos que melhoram a estamina e a vitalidade para treinos mais intensos.</p>
+                </div>
+                <div class="card">
+                    <div class="text-6xl mb-4 highlight-text">🧘</div>
+                    <h3 class="text-2xl font-bold mb-2">Controle de Fadiga e Estresse</h3>
+                    <p class="text-gray-600">Adaptógenos que regulam o cortisol e otimizam a recuperação mental e física.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="evidence" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-2">Nível de Evidência: O Que Realmente Funciona?</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-8 text-balance">Nem todos os suplementos são criados iguais. Este gráfico classifica os produtos naturais com base na força das evidências científicas para os seus objetivos, ajudando a tomar decisões informadas.</p>
+            <div class="card">
+                <div class="chart-container h-96 md:h-[500px]">
+                    <canvas id="evidenceChart"></canvas>
+                </div>
+                 <p class="mt-4 text-sm text-gray-500 text-center">O gráfico compara o nível de evidência científica para cada produto natural em relação aos objetivos de ganho de massa, energia e controle de estresse. Produtos naturais com pontuação mais alta, como Ashwagandha e Pó de Beterraba, possuem estudos mais robustos que apoiam sua eficácia.</p>
+            </div>
+        </section>
+        
+        <section id="muscle" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Foco: Ganho de Massa Muscular</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Ashwagandha</h3>
+                    <p class="text-gray-600 mb-4">A mais estudada para força e massa. Reduz o cortisol, otimizando o ambiente anabólico.</p>
+                    <div class="chart-container h-64">
+                        <canvas id="ashwagandhaChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-sm text-gray-500 text-center">Estudos mostram que a suplementação com Ashwagandha, combinada com treino, pode aumentar significativamente a força muscular.</p>
+                </div>
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Feno Grego</h3>
+                    <p class="text-gray-600 mb-4">Melhora a força e a composição corporal, embora o efeito sobre a testosterona seja debatido.</p>
+                    <div class="chart-container h-64">
+                        <canvas id="fenugreekChart"></canvas>
+                    </div>
+                    <p class="mt-4 text-sm text-gray-500 text-center">Demonstra melhorias na composição corporal, favorecendo a massa magra em detrimento da gordura.</p>
+                </div>
+                <div class="card md:col-span-2 lg:col-span-1">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Tongkat Ali</h3>
+                    <p class="text-gray-600 mb-4">Promissor para aumentar a testosterona e a força, mas requer cautela com a fonte do produto.</p>
+                    <div class="chart-container h-64">
+                        <canvas id="tongkatChart"></canvas>
+                    </div>
+                     <p class="mt-4 text-sm text-gray-500 text-center">Potencial para elevar os níveis de testosterona, o que é fundamental para o desenvolvimento muscular.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="energy" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Foco: Energia e Disposição</h2>
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Pó de Beterraba e a Via do Óxido Nítrico</h3>
+                    <p class="text-gray-600 mb-6">O nitrato da beterraba é convertido em óxido nítrico (NO), que melhora o fluxo sanguíneo, a oxigenação muscular e a resistência à fadiga.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-4">🌿</span>
+                            <div>
+                                <h4 class="font-bold">1. Consumo de Nitrato (NO₃⁻)</h4>
+                                <p class="text-sm text-gray-500">Presente na beterraba.</p>
+                            </div>
+                        </div>
+                         <div class="pl-5 text-2xl highlight-text">↓</div>
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-4">👅</span>
+                            <div>
+                                <h4 class="font-bold">2. Conversão a Nitrito (NO₂⁻)</h4>
+                                <p class="text-sm text-gray-500">Por bactérias na saliva.</p>
+                            </div>
+                        </div>
+                        <div class="pl-5 text-2xl highlight-text">↓</div>
+                        <div class="flex items-center">
+                            <span class="text-2xl mr-4">💪</span>
+                            <div>
+                                <h4 class="font-bold">3. Conversão a Óxido Nítrico (NO)</h4>
+                                <p class="text-sm text-gray-500">No estômago e tecidos.</p>
+                            </div>
+                        </div>
+                        <div class="pl-5 text-2xl highlight-text">↓</div>
+                         <div class="flex items-center">
+                            <span class="text-2xl mr-4">🚀</span>
+                            <div>
+                                <h4 class="font-bold">4. Vasodilatação e Performance</h4>
+                                <p class="text-sm text-gray-500">Aumento do fluxo sanguíneo e oxigênio para os músculos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                 <div class="card">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Mel: Energia Rápida e Sustentada</h3>
+                    <p class="text-gray-600 mb-4">A combinação de glicose e frutose do mel oferece uma liberação de energia mais estável em comparação com açúcares simples, evitando picos e quedas bruscas.</p>
+                    <div class="chart-container h-80">
+                        <canvas id="honeyChart"></canvas>
+                    </div>
+                     <p class="mt-4 text-sm text-gray-500 text-center">Este gráfico ilustra como o mel proporciona uma curva de energia mais suave e duradoura, ideal para sustentar o desempenho durante os treinos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="stress" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-2">Foco: Controle do Estresse e Fadiga</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-8 text-balance">Adaptógenos são substâncias que ajudam o corpo a se adaptar ao estresse. Este gráfico compara os principais adaptógenos em múltiplos fatores de bem-estar.</p>
+            <div class="card">
+                 <div class="chart-container h-80 md:h-96">
+                    <canvas id="adaptogenChart"></canvas>
+                </div>
+                <p class="mt-4 text-sm text-gray-500 text-center">Ashwagandha se destaca como a mais completa para controle do estresse, com fortes efeitos na redução do cortisol e melhoria do sono. Ginseng e Tongkat Ali também oferecem benefícios significativos, especialmente para energia e humor.</p>
+            </div>
+        </section>
+
+        <section id="timing" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Timing é Tudo: Quando Consumir?</h2>
+            <div class="relative pl-8 border-l-2 border-dashed border-gray-300">
+                <div class="mb-8 timeline-item">
+                    <h3 class="text-xl font-bold highlight-text mb-2">Pré-Treino (30-180 min antes)</h3>
+                    <p class="font-semibold">Objetivo: Energia, Foco e Fluxo Sanguíneo</p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2">
+                        <li><span class="font-bold">Pó de Beterraba:</span> Otimizar o óxido nítrico.</li>
+                        <li><span class="font-bold">Mel:</span> Energia rápida e sustentada.</li>
+                        <li><span class="font-bold">Ginseng Coreano:</span> Energia e resistência.</li>
+                         <li><span class="font-bold">Maca Peruana Preta:</span> Estamina e vigor.</li>
+                    </ul>
+                </div>
+                 <div class="mb-8 timeline-item">
+                    <h3 class="text-xl font-bold highlight-text mb-2">Pós-Treino (Até 30 min depois)</h3>
+                    <p class="font-semibold">Objetivo: Recuperação e Reposição</p>
+                    <ul class="list-disc list-inside text-gray-600 mt-2">
+                        <li><span class="font-bold">Mel:</span> Repor glicogênio muscular.</li>
+                        <li><span class="font-bold">Ashwagandha:</span> Reduzir cortisol e inflamação.</li>
+                        <li><span class="font-bold">Feno Grego:</span> Apoiar a recuperação e massa magra.</li>
+                    </ul>
+                </div>
+                <div class="timeline-item">
+                    <h3 class="text-xl font-bold highlight-text mb-2">Manutenção Diária</h3>
+                    <p class="font-semibold">Objetivo: Equilíbrio Hormonal, Imunidade e Bem-Estar</p>
+                     <ul class="list-disc list-inside text-gray-600 mt-2">
+                        <li><span class="font-bold">Ashwagandha:</span> Manhã (estresse) ou noite (sono).</li>
+                        <li><span class="font-bold">Tongkat Ali:</span> Suporte hormonal.</li>
+                        <li><span class="font-bold">Cogumelos (Maitake/Shiitake):</span> Suporte imunológico.</li>
+                        <li><span class="font-bold">Moringa:</span> Aporte nutricional.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="safety" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Segurança em Primeiro Lugar</h2>
+             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card warning-card">
+                    <h3 class="text-xl font-bold text-red-700 mb-2">Cuidado com Evidências Limitadas</h3>
+                    <p class="text-red-800">Produtos naturais como 🌿Safed Musli, 🌿Catuaba, e 🌿Fadogia Agrestis, carecem de estudos robustos em humanos. Seu uso deve ser feito com extrema cautela e sob orientação profissional.</p>
+                </div>
+                <div class="card warning-card">
+                    <h3 class="text-xl font-bold text-red-700 mb-2">Ineficaz Para Seus Objetivos</h3>
+                     <p class="text-red-800">Apesar da fama, 🌿Tribulus Terrestris, demonstrou ser ineficaz para aumentar a testosterona ou promover ganho de massa muscular em estudos humanos. Não é recomendado para estes fins.</p>
+                </div>
+                 <div class="card warning-card">
+                    <h3 class="text-xl font-bold text-red-700 mb-2">Interações Medicamentosas</h3>
+                    <p class="text-red-800">Muitos produtos naturais (🌿Ginseng, 🌿Feno Grego, 🌿Ginkgo) podem interagir com medicamentos para diabetes, pressão arterial e coagulação. A consulta médica é essencial.</p>
+                </div>
+                 <div class="card warning-card">
+                    <h3 class="text-xl font-bold text-red-700 mb-2">Qualidade e Contaminação</h3>
+                    <p class="text-red-800">Suplementos como 🌿Tongkat Ali podem ter contaminação por metais pesados. Sempre escolha marcas com certificação de terceiros para garantir pureza e segurança.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="detailed-efficacy" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Análise Detalhada de Eficácia e Segurança</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-8 text-balance">Esta seção oferece uma visão aprofundada da eficácia e do nível de evidência científica para cada produto natural, destacando seus benefícios e as considerações de segurança.</p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Cogumelo Shiitake (Lentinula edodes), originário da Ásia</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Crescimento Muscular/Desempenho</td>
+                                <td class="px-4 py-2 border-b">Fonte de proteína e aminoácidos essenciais (leucina) para crescimento muscular, resistência, redução de fadiga e foco mental.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz (Indireto)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Imunidade</td>
+                                <td class="px-4 py-2 border-b">Fortalece o sistema imunológico, combate micróbios, anti-inflamatório.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Saúde Cardiovascular</td>
+                                <td class="px-4 py-2 border-b">Reduz colesterol e inflamação.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Energia/Metabolismo</td>
+                                <td class="px-4 py-2 border-b">Rico em vitaminas B e cobre para produção de energia.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz (Indireto)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Humor/Estresse</td>
+                                <td class="px-4 py-2 border-b">Triptofano e fenilalanina para regulação do humor e resposta ao estresse.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz (Indireto)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Cogumelo Maitake (Grifola frondosa), originário da Ásia</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Imunidade</td>
+                                <td class="px-4 py-2 border-b">Ativa e modula o sistema imunológico.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Açúcar no Sangue</td>
+                                <td class="px-4 py-2 border-b">Suporta níveis saudáveis, melhora sensibilidade à insulina.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Vitalidade/Energia/Fadiga</td>
+                                <td class="px-4 py-2 border-b">Ajuda a adaptar ao estresse, reduz fadiga, melhora energia.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Estresse Oxidativo</td>
+                                <td class="px-4 py-2 border-b">Rico em antioxidantes.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Controle de Peso</td>
+                                <td class="px-4 py-2 border-b">Pesquisas preliminares indicam suporte a metabolismo saudável e oxidação de gorduras.</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Limitada</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Síndrome de Fadiga Crônica</td>
+                                <td class="px-4 py-2 border-b">Utilizado, mas mais evidências são necessárias.</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Limitada</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Moringa Oleífera (Moringa oleifera), nativa do Norte da Índia</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Antioxidante</td>
+                                <td class="px-4 py-2 border-b">Rica em antioxidantes que combatem radicais livres.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Açúcar no Sangue</td>
+                                <td class="px-4 py-2 border-b">Ajuda a reduzir os níveis de açúcar no sangue.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Colesterol/Triglicerídeos</td>
+                                <td class="px-4 py-2 border-b">Pode possuir propriedades anti-hiperlipidêmicas.</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Limitada</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Inflamação</td>
+                                <td class="px-4 py-2 border-b">Vários compostos podem ter propriedades anti-inflamatórias.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Nutrição Geral</td>
+                                <td class="px-4 py-2 border-b">Excelente fonte de vitaminas e minerais.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Energia/Fadiga/Ganho de Massa</td>
+                                <td class="px-4 py-2 border-b">Não há evidências diretas de que impulsione significativamente.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Safed Musli (Chlorophytum borivilianum), erva rara da Índia</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Testosterona/Massa Muscular/Energia/Desempenho Sexual</td>
+                                <td class="px-4 py-2 border-b">Alegações fortes na medicina Ayurvédica para ganho muscular, energia, testosterona e libido.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Evidência Insuficiente/Inconclusivo (em humanos)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Adaptógeno/Estresse/Fadiga</td>
+                                <td class="px-4 py-2 border-b">Auxilia o corpo a se adaptar ao estresse e reduzir fadiga e fraqueza.</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Limitada/Tradicional</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Catuaba (Erythroxylum catuaba / Trichilia catigua), nativa do Brasil</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Desejo/Desempenho Sexual</td>
+                                <td class="px-4 py-2 border-b">Tradicionalmente utilizada como afrodisíaco.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Evidência Insuficiente (em humanos)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Energia/Resistência/Vitalidade</td>
+                                <td class="px-4 py-2 border-b">Valorizada tradicionalmente para promover energia e vitalidade.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Evidência Insuficiente (em humanos)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Fadiga Mental/Física</td>
+                                <td class="px-4 py-2 border-b">Empregada tradicionalmente para fadiga mental e física contínua.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Evidência Insuficiente (em humanos)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Segurança</td>
+                                <td class="px-4 py-2 border-b">Não há informações científicas suficientes para determinar se é segura.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Inconclusivo/Não Comprovado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Fadogia Agrestis (Fadogia agrestis), planta da Nigéria</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Testosterona/Desempenho Sexual/Muscular</td>
+                                <td class="px-4 py-2 border-b">Pesquisas em animais sugerem aumento de testosterona e melhora de comportamentos sexuais; alegações de suporte à construção muscular.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Evidência Limitada/Não Comprovado (em humanos)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Segurança</td>
+                                <td class="px-4 py-2 border-b">Não há informações suficientes para saber se é segura ou quais seriam seus possíveis efeitos colaterais. Há preocupações sobre efeitos a longo prazo.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Inconclusivo/Não Comprovado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Tribulus Terrestris (Tribulus terrestris), planta com frutos espinhosos</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Desejo Sexual (mulheres e homens)</td>
+                                <td class="px-4 py-2 border-b">Pode melhorar a experiência e o desejo sexual.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Composição Corporal/Desempenho Atlético/Testosterona</td>
+                                <td class="px-4 py-2 border-b">Frequentemente comercializado como impulsionador de testosterona e desempenho atlético.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Ineficaz (em humanos)</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Ginkgo Biloba (Ginkgo biloba), árvore decídua da China Antiga</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Função Cognitiva (Demência)</td>
+                                <td class="px-4 py-2 border-b">Pode melhorar a função cognitiva em demência leve (tratamento a longo prazo).</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Mista</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Depressão/Esquizofrenia</td>
+                                <td class="px-4 py-2 border-b">Pode ser benéfico.</td>
+                                <td class="px-4 py-2 border-b text-yellow-600">Evidência Mista</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Doenças Cardíacas/Pressão Alta/Zumbido/Esclerose Múltipla/Glaucoma</td>
+                                <td class="px-4 py-2 border-b">Não parece beneficiar estas condições.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Ineficaz</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Ganho de Massa Muscular/Energia Física</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Segurança</td>
+                                <td class="px-4 py-2 border-b">Sementes cruas/torradas são venenosas; extensas interações medicamentosas e contraindicações.</td>
+                                <td class="px-4 py-2 border-b text-red-600">Risco Elevado</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Raiz de Burdock (Arctium lappa), nativa da Europa e Ásia</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Crescimento Muscular/Desempenho</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Imunidade</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Saúde Cardiovascular</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Energia/Metabolismo</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Humor/Estresse</td>
+                                <td class="px-4 py-2 border-b">Não há informações sobre benefícios diretos.</td>
+                                <td class="px-4 py-2 border-b text-gray-600">Não Aplicável / Indireto</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="card md:col-span-2">
+                    <h3 class="text-xl font-bold mb-4 highlight-text">Tongkat Ali (Eurycoma longifolia Jack), nativa do Sudeste Asiático</h3>
+                    <table class="efficacy-table w-full text-left border-collapse table-auto">
+                        <thead>
+                            <tr>
+                                <th class="px-4 py-2 border-b">Área</th>
+                                <th class="px-4 py-2 border-b">Benefício/Uso Reportado</th>
+                                <th class="px-4 py-2 border-b">Eficácia/Evidência</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Testosterona/Massa Muscular/Energia/Desempenho Sexual</td>
+                                <td class="px-4 py-2 border-b">Pode aumentar os níveis de testosterona, libido, desempenho atlético e massa muscular.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz (Evidência Preliminar)</td>
+                            </tr>
+                            <tr>
+                                <td class="px-4 py-2 border-b">Estresse/Fadiga</td>
+                                <td class="px-4 py-2 border-b">Ajuda a reduzir hormônios do estresse, diminui ansiedade e melhora o humor.</td>
+                                <td class="px-4 py-2 border-b text-green-600">Eficaz</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section id="theoretical-reference-section" class="mb-16">
+            <h2 class="text-3xl section-title text-center mb-8">Referencial Teórico Detalhado</h2>
+            <div class="text-center mb-8">
+                <button id="toggle-theoretical-reference" class="inline-block bg-secondary text-white font-bold py-3 px-6 rounded-full shadow-lg hover:bg-teal-700 transition duration-300">
+                    Expandir Referencial Teórico
+                </button>
+            </div>
+            <div id="theoretical-content" class="hidden card p-6 text-gray-700">
+                <h1 class="text-2xl font-bold mb-4">Guia Abrangente de Ervas e Raízes para Otimização do Desempenho Físico e Bem-Estar</h1>
+                <h2 class="text-xl font-bold mb-3 highlight-text">I. Introdução: O Poder da Natureza para Massa Muscular, Energia e Controle do Estresse</h2>
+                <p class="mb-4">Este guia abrangente explora as propriedades de raízes e ervas específicas, focando em como elas podem otimizar o ganho de massa muscular, aumentar a energia e disposição, e auxiliar no controle da fadiga e do estresse. O objetivo é fornecer informações baseadas em evidências para o uso consciente e seguro desses suplementos naturais.</p>
+                <p class="mb-4">No universo dos suplementos, especialmente os naturais, a informação pode ser vasta e, por vezes, contraditória. É crucial basear as escolhas em pesquisas científicas sólidas, distinguindo entre usos tradicionais, estudos preliminares (animais ou <i>in vitro</i>) e ensaios clínicos em humanos. A falta de regulamentação rigorosa por órgãos como a FDA para muitos suplementos herbais <sup>[1, 2, 3, 4, 5, 6]</sup> exige cautela e a consulta a profissionais de saúde antes de iniciar qualquer regime de suplementação. A pureza e a potência dos produtos podem variar significativamente, e muitos não foram testados para segurança.<sup>[1]</sup></p>
+
+                <h2 class="text-xl font-bold mb-3 highlight-text">II. Perfis Detalhados de Ervas e Raízes: Benefícios, Usos e Considerações Individuais</h2>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Safed Musli (Chlorophytum borivilianum)</h3>
+                <p class="mb-2">Safed Musli é uma erva rara da Índia, valorizada na Ayurveda por suas raízes brancas e carnudas. É considerada um potente adaptógeno, auxiliando o corpo a se adaptar ao estresse e a restaurar o equilíbrio.<sup>[7]</sup> Atualmente, esta espécie vegetal está ameaçada globalmente devido à colheita excessiva.<sup>[8]</sup></p>
+                <p class="mb-2">Tradicionalmente, a Safed Musli é utilizada para promover o desenvolvimento e reparo muscular, dada sua riqueza em proteínas e nutrientes. É frequentemente incorporada em rotinas de musculação para apoiar o crescimento e a recuperação muscular.<sup>[7]</sup> Além disso, é conhecida por aumentar o vigor físico e a resistência, sendo empregada por atletas e entusiastas do <i>fitness</i> para impulsionar a resistência, força e saúde geral. Sua eficácia na redução do cansaço e fraqueza também é notável.<sup>[7]</sup> Como adaptógeno, a Safed Musli contribui para o gerenciamento do estresse, auxiliando o corpo a manter o equilíbrio e a diminuir a fadiga.<sup>[7]</sup> Para a saúde masculina, é um recurso potente para a saúde reprodutiva, podendo melhorar os níveis de testosterona, libido, contagem e motilidade de espermatozoides.<sup>[7]</sup> No contexto da saúde feminina, auxilia na regulação do sistema hormonal, aliviando sintomas de desequilíbrios como períodos irregulares, oscilações de humor e fadiga, além de promover a fertilidade e reduzir o desconforto menstrual.<sup>[7]</sup> Outros benefícios incluem o fortalecimento do sistema imunológico, a regulação dos níveis de açúcar no sangue e propriedades antienvelhecimento devido aos seus antioxidantes.<sup>[7]</sup></p>
+                <p class="mb-2">A dosagem típica para Safed Musli em pó é de 1 a 2 gramas, misturados com leite morno ou água para melhorar a absorção e eficácia. Cápsulas também estão disponíveis para maior conveniência.<sup>[7]</sup> Contudo, é importante notar que não há informações científicas suficientes para determinar uma faixa de doses apropriada.<sup>[8]</sup> Existe uma clara discrepância nas informações disponíveis: enquanto a RxList <sup>[8]</sup>, uma fonte médica mais conservadora, indica "Evidência Insuficiente para Avaliar Eficácia para Musculação... Estresse... Melhoria do Desempenho Sexual... Nenhuma pesquisa confiável em pessoas", a Deep Ayurveda <sup>[7]</sup>, um site comercial, faz alegações mais fortes sobre ganho muscular, energia e testosterona. A ausência de estudos clínicos robustos em humanos, conforme destacado pela RxList, sugere que as alegações de eficácia para os objetivos do usuário (ganho de massa, energia) são, no mínimo, não comprovadas cientificamente em humanos. Isso implica que o uso deve ser abordado com extrema cautela, considerando a evidência como preliminar ou anedótica, não como um fato científico estabelecido. Não há informações específicas sobre interações medicamentosas nos trechos fornecidos.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Ginkgo Biloba (Ginkgo biloba)</h3>
+                <p class="mb-2">O Ginkgo Biloba é uma árvore decídua, frequentemente referida como um "fóssil vivo", que foi utilizada por suas propriedades medicinais na China Antiga e introduzida na medicina ocidental em 1964.<sup>[9]</sup></p>
+                <p class="mb-2">Este suplemento é um dos mais amplamente utilizados globalmente, contendo dois ingredientes ativos principais: terpeno lactonas e glicosídeos de ginkgo flavona.<sup>[9]</sup> Pesquisas sugerem que pode beneficiar a função cognitiva, a depressão e a reabilitação de acidentes vasculares cerebrais (AVC).<sup>[9]</sup> Um estudo de 2020 indicou que o extrato de Ginkgo Biloba pode melhorar a função cognitiva em indivíduos com demência leve, especialmente com tratamento a longo prazo (mais de 24 semanas) a uma dosagem de 240 mg por dia.<sup>[9]</sup> Embora a evidência geral seja inconclusiva, o extrato de Ginkgo Biloba pode ser benéfico para pessoas com depressão e esquizofrenia.<sup>[9]</sup> No entanto, o National Center for Complementary and Integrative Health (NCCIH) afirma que o Ginkgo Biloba não parece beneficiar condições como doenças cardíacas, pressão alta, zumbido ou esclerose múltipla.<sup>[9]</sup> Uma revisão sistemática de 2025 também concluiu que não foi eficaz na melhoria da pressão ocular, visão ou frequência cardíaca em indivíduos com glaucoma.<sup>[9]</sup></p>
+                <p class="mb-2">As fontes consultadas não fornecem informações sobre benefícios diretos para ganho de massa muscular ou aumento de energia física.<sup>[9]</sup> Embora uma melhoria na função cognitiva possa, indiretamente, auxiliar no foco durante o treinamento, não é um benefício primário alinhado aos objetivos do usuário. A relevância do Ginkgo Biloba para os objetivos principais do usuário (ganho de massa muscular e energia) é limitada, pois seus benefícios são predominantemente cognitivos.</p>
+                <p class="mb-2">O Ginkgo Biloba está disponível em cápsulas, comprimidos, extratos líquidos e folhas secas para chás. A maioria dos extratos de Ginkgo Biloba está na forma de EGb 761, que geralmente contém 6% de terpenoides e 24% de glicosídeos flavonoides. As dosagens variam, mas muitos estudos utilizam entre 120 e 240 mg por dia. Alguns fabricantes recomendam 40 mg três vezes ao dia ou 80 mg duas vezes ao dia.<sup>[9]</sup></p>
+                <p class="mb-2">Os efeitos colaterais possíveis incluem dor de cabeça, tontura, náusea, dor de estômago, constipação, reações alérgicas na pele e palpitações cardíacas.<sup>[9, 10]</sup> O NCCIH adverte que comer sementes de ginkgo cruas ou torradas pode ser venenoso e levar a efeitos colaterais graves.<sup>[9]</sup> Pessoas com distúrbios hemorrágicos, aquelas que serão submetidas a cirurgias (devendo interromper o uso 2 semanas antes), gestantes ou lactantes, e indivíduos com epilepsia ou propensão a convulsões devem evitar o uso de Ginkgo Biloba.<sup>[9]</sup> O suplemento pode interagir com certos medicamentos, como antiplaquetários, anticoagulantes e anti-inflamatórios não esteroides (AINEs), incluindo aspirina, clopidogrel, celecoxibe, nifedipina, omeprazol, ticagrelor, etoricoxibe, insulina e domperidona.<sup>[9, 10]</sup> A extensa lista de contraindicações e interações, especialmente com medicamentos para coagulação sanguínea e antes de cirurgias, impõe riscos significativos que superam quaisquer benefícios indiretos para os objetivos específicos do usuário, tornando a segurança a principal consideração.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Catuaba (Erythroxylum catuaba / Trichilia catigua)</h3>
+                <p class="mb-2">A Catuaba é uma erva nativa do Brasil, tradicionalmente reverenciada pelo povo Tupi por suas qualidades revigorantes e elevadoras do espírito.<sup>[11]</sup></p>
+                <p class="mb-2">É utilizada para aumentar o desejo sexual e tratar problemas de desempenho sexual masculino.<sup>[12]</sup> Também é empregada para agitação, insônia relacionada à pressão alta, nervosismo, fadiga mental e física contínua (neurastenia), memória fraca e como tônico.<sup>[12]</sup> Tradicionalmente, é valorizada por promover energia, resistência e vitalidade geral, além de um espírito alegre e equilíbrio emocional, e por revigorar o corpo em momentos de fadiga ocasional.<sup>[11]</sup> A Catuaba também contém antioxidantes naturais que ajudam a combater o estresse oxidativo.<sup>[11]</sup></p>
+                <p class="mb-2">A casca da Catuaba é a parte utilizada para fins medicinais.<sup>[12]</sup> A forma de consumo mais comum é o chá, preparado com 1-2 colheres de chá de pó da casca por xícara de água quente, até três vezes ao dia. Pode ser adicionado a <i>smoothies</i> ou outros chás. Para uma infusão mais potente, recomenda-se ferver por 5-15 minutos em fogo baixo.<sup>[11]</sup></p>
+                <p class="mb-2">É fundamental salientar que não há informações científicas suficientes para determinar se a Catuaba é segura para consumo.<sup>[12]</sup> A evidência científica para os benefícios da Catuaba é limitada, e as alegações são amplamente baseadas no uso tradicional e anedótico, com pouca validação científica rigorosa, especialmente em termos de segurança e dosagem.<sup>[12]</sup> A RxList <sup>[12]</sup> afirma explicitamente que "não há informações suficientes disponíveis para saber se a catuaba é segura" e "não há informações científicas suficientes para determinar uma faixa de doses apropriada". Isso contrasta com as descrições mais entusiastas de um site comercial.<sup>[11]</sup> Para um relatório baseado em evidências, a falta de dados de segurança e eficácia em humanos é um alerta que deve ser comunicado claramente ao usuário, desaconselhando o uso para fins de performance sem supervisão profissional. Além disso, deve-se evitar o uso durante a gravidez e amamentação devido à falta de informações sobre sua segurança nestes períodos.<sup>[12]</sup> A erva deve ser mantida fora do alcance de crianças.<sup>[11]</sup> Não há informações sobre interações medicamentosas nos trechos fornecidos.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Pó de Beterraba (Beta Vulgaris)</h3>
+                <p class="mb-2">É importante notar que as informações disponíveis nas fontes de pesquisa se referem especificamente ao <b>suco de beterraba</b>, não ao pó de beterraba.<sup>[13, 14]</sup> Embora ambos contenham nitrato, a concentração e a biodisponibilidade podem variar. As recomendações a seguir são para o suco de beterraba, e o uso do pó deve ser abordado com cautela, assumindo que os efeitos podem ser similares, mas não idênticos, e a dosagem pode precisar de ajuste.</p>
+                <p class="mb-2">O suco de beterraba é conhecido por aumentar os níveis de óxido nítrico (NO) no corpo, o que desempenha múltiplas funções relacionadas ao aumento do fluxo sanguíneo, troca gasosa, eficiência mitocondrial e fortalecimento da contração muscular.<sup>[13, 14]</sup> Estes aprimoramentos de biomarcadores indicam que a suplementação com suco de beterraba pode ter efeitos ergogênicos na resistência cardiorrespiratória, beneficiando o desempenho atlético ao melhorar a performance em várias distâncias e aumentar o tempo até a exaustão em intensidades submáximas.<sup>[13]</sup></p>
+                <p class="mb-2">Em relação à redução da fadiga, o suco de beterraba pode melhorar a produção de potência muscular e a ressíntese de fosfocreatina, o que atrasa o esgotamento durante esforços repetitivos de alta intensidade.<sup>[14]</sup> As evidências sugerem que pode diminuir a fadiga muscular associada ao exercício de alta intensidade, possivelmente ao limitar o acúmulo de metabólitos que induzem a fadiga.<sup>[14]</sup> A melhoria da oxigenação muscular é um benefício direto do aumento do NO, que promove a vasodilatação, incrementando o fluxo sanguíneo para os músculos e a transferência de oxigênio.<sup>[13]</sup> Para os objetivos do usuário, o suco de beterraba é considerado de "alto nível de evidência" para melhorar o desempenho atlético com dosagem adequada e tipos específicos de esforço.<sup>[13]</sup></p>
+                <p class="mb-2">A dosagem típica para o suco de beterraba, conforme a maioria dos estudos, mostra efeitos ergogênicos com uma dose de suplementação de 6 a 8 mmol de NO3−. Atletas de alto desempenho podem necessitar de uma dose ligeiramente maior, como 9,6 mmol de NO3−.<sup>[13]</sup> Doses agudas em estudos variaram de aproximadamente 5 mmol a 11,4 mmol.<sup>[14]</sup></p>
+                <p class="mb-2">O melhor horário para consumo do suco de beterraba é iniciar a ingestão 90 minutos antes do esforço atlético, pois o pico de NO3− ocorre 2-3 horas após a ingestão. Recomenda-se um consumo de 150-180 minutos antes do esforço de alta intensidade.<sup>[13, 14]</sup></p>
+                <p class="mb-2">Quanto às interações, a combinação do suco de beterraba com cafeína pode anular os efeitos benéficos, não resultando em uma melhoria maior do que a suplementação separada de cada um.<sup>[13]</sup> Além disso, enxaguantes antissépticos bucais devem ser evitados, pois podem impedir o aumento desejado dos níveis de NO2− após a ingestão de NO3−.<sup>[13]</sup></p>
+                <p class="mb-2">A distinção entre suco e pó de beterraba é crucial. Embora o nitrato seja o componente ativo, a forma de consumo (líquido vs. pó) pode influenciar a absorção e a concentração. É fundamental alertar o usuário sobre essa distinção e basear as recomendações na forma pesquisada (suco), com uma ressalva sobre a aplicabilidade direta ao pó. A explicação do ciclo do óxido nítrico e como ele afeta o desempenho muscular (fluxo sanguíneo, ressíntese de fosfocreatina, contração muscular) fornece uma compreensão aprofundada da base fisiológica dos benefícios. A clareza sobre o tempo de consumo e a interação com a cafeína são informações práticas essenciais para o usuário otimizar os resultados e evitar efeitos negativos.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Mel (Apis mellifera - Honey)</h3>
+                <p class="mb-2">O mel é um alimento natural produzido pelas abelhas, composto principalmente por 80% de carboidratos (glicose e frutose), com traços de minerais, aminoácidos e enzimas.<sup>[15]</sup> O mel cru é geralmente preferível ao processado, pois retém mais nutrientes, como enzimas e antioxidantes, que são frequentemente perdidos durante o processamento.<sup>[15]</sup></p>
+                <p class="mb-2">O mel serve como uma excelente fonte de energia rápida e sustentada para atletas, devido à sua composição de glicose e frutose, que oferece energia sem os picos e quedas associados a fontes sintéticas.<sup>[15, 16]</sup> Ele ajuda a manter os níveis de energia, fornecendo aos músculos um suprimento constante de glicose e repondo o glicogênio muscular esgotado.<sup>[16]</sup> Além disso, o mel auxilia na recuperação muscular e no desempenho, repondo as reservas de glicogênio e combatendo o estresse oxidativo.<sup>[15, 16]</sup> Seus nutrientes possuem propriedades anti-inflamatórias, especialmente o mel de Manuka devido aos compostos bioativos únicos como o Metilglioxal (MGO), o que pode ajudar a reduzir os danos musculares e apoiar a recuperação.<sup>[16]</sup> Os aminoácidos essenciais presentes no mel aceleram a reposição de glicogênio muscular pós-exercício.<sup>[15]</sup> O mel também é rico em antioxidantes e minerais que combatem o estresse oxidativo e a inflamação.<sup>[15, 16]</sup></p>
+                <p class="mb-2">Para otimizar a reposição de glicogênio e a recuperação muscular, é recomendado consumir mel em até 30 minutos após o treino.<sup>[16]</sup> Pode ser consumido pré, durante ou pós-exercício para otimizar os níveis de energia, hidratação e recuperação.<sup>[15]</sup> Combinar mel com uma fonte de proteína, como em um <i>shake</i> de proteína ou com iogurte grego, pode otimizar ainda mais a recuperação, fornecendo aminoácidos essenciais para o reparo muscular.<sup>[16]</sup></p>
+                <p class="mb-2">O mel não é apenas um adoçante, mas uma fonte de carboidratos com absorção diferenciada (glicose e frutose) que proporciona energia estável, crucial para atletas. A ênfase no mel <i>cru</i> <sup>[15]</sup> é uma consideração prática sobre a preservação de enzimas e antioxidantes, que são perdidos no processamento. Sua capacidade de repor glicogênio muscular pós-treino <sup>[15, 16]</sup> e suas propriedades antioxidantes e anti-inflamatórias <sup>[15, 16]</sup> o tornam um carboidrato ideal para recuperação. A recomendação de combiná-lo com proteína <sup>[16]</sup> para sinergia na recuperação muscular é uma estratégia valiosa. Não há informações específicas sobre efeitos colaterais ou interações medicamentosas nos trechos fornecidos.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Tribulus Terrestris (Tribulus terrestris)</h3>
+                <p class="mb-2">Tribulus Terrestris é uma planta com frutos espinhosos, tradicionalmente conhecida como afrodisíaco em várias culturas.<sup>[17]</sup></p>
+                <p class="mb-2">Este suplemento pode melhorar a experiência e o desejo sexual em mulheres com disfunção ou baixo desejo, e a satisfação sexual em homens com baixo desejo.<sup>[17]</sup> No entanto, é crucial destacar que o Tribulus Terrestris é considerado ineficaz ou inconclusivo para os objetivos do usuário relacionados ao ganho de massa muscular e desempenho atlético. As evidências científicas indicam que não parece melhorar a composição corporal ou o desempenho em atletas, seja sozinho ou em combinação com outras ervas e suplementos.<sup>[17]</sup> Além disso, não parece aumentar os níveis de testosterona em humanos.<sup>[17]</sup></p>
+                <p class="mb-2">A dosagem mais frequentemente utilizada por adultos é de 750-1200 mg por via oral diariamente, por até 12 semanas.<sup>[17]</sup></p>
+                <p class="mb-2">A principal e mais importante informação para o usuário é que, apesar de ser frequentemente comercializado como um impulsionador de testosterona e desempenho atlético, as evidências científicas fornecidas indicam que o Tribulus Terrestris é <i>ineficaz</i> para ganho de massa muscular e não aumenta a testosterona em humanos.<sup>[17]</sup> Esta desmistificação é crucial, pois impede o usuário de investir em um produto ineficaz para seus objetivos declarados, sublinhando a importância de verificar a evidência científica por trás das alegações de marketing.</p>
+                <p class="mb-2">Existem interações moderadas a serem consideradas. O Tribulus pode ter um efeito diurético, o que pode diminuir a eliminação de lítio pelo corpo, aumentando seus níveis e o risco de efeitos colaterais sérios. Indivíduos que tomam lítio devem consultar um profissional de saúde, pois a dose de lítio pode precisar ser ajustada.<sup>[17]</sup> Além disso, pode diminuir os níveis de açúcar no sangue, o que pode causar hipoglicemia se tomado com medicamentos para diabetes; o monitoramento rigoroso da glicemia é aconselhado.<sup>[17]</sup> Também pode diminuir a pressão arterial, causando hipotensão se tomado com medicamentos anti-hipertensivos; o monitoramento da pressão arterial é recomendado.<sup>[17]</sup></p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Ginseng Coreano (Panax ginseng)</h3>
+                <p class="mb-2">O <i>Panax ginseng</i> é amplamente conhecido como Ginseng Coreano.<sup>[18]</sup> É uma raiz extensivamente utilizada por seus efeitos adaptogênicos, imunomoduladores e ergogênicos.<sup>[18]</sup></p>
+                <p class="mb-2">Este ginseng pode apoiar a energia e o foco.<sup>[2]</sup> Alguns estudos relataram diminuição da frequência cardíaca e aumento do consumo máximo de oxigênio.<sup>[18]</sup> Classificado como adaptógeno, o Ginseng Coreano auxilia o corpo a lidar com o estresse <sup>[18]</sup> e pode melhorar a fadiga, incluindo a relacionada ao câncer e a fadiga crônica.<sup>[18]</sup> A evidência para o desempenho físico é conflitante, mas estudos bem controlados com doses mais altas (2g/dia de raiz seca por pelo menos 8 semanas) em maior número de sujeitos mostraram melhora no desempenho físico ou psicomotor, especialmente em indivíduos não treinados ou com mais de 40 anos.<sup>[18]</sup> Outros benefícios incluem o suporte à saúde do sistema imunológico, a ação como fonte de antioxidantes <sup>[2]</sup> e a potencial melhoria da disfunção sexual.<sup>[18]</sup></p>
+                <p class="mb-2">A dosagem típica da raiz seca em pó varia de 1-2 gramas por dia, por até 3 meses, ou extratos de 100-800 mg por dia.<sup>[18]</sup> Pode ser consumido mastigado, em pó, extrato líquido, decocção ou infusão.<sup>[18]</sup></p>
+                <p class="mb-2">Os efeitos colaterais podem incluir dor ou sensibilidade mamária, dor de cabeça, ciclos menstruais irregulares ou sangramento e insônia.<sup>[2]</sup> Reações de hipersensibilidade, anafilaxia, hipertensão, diarreia, insônia, mastalgia, erupção cutânea, confusão e depressão (descritas como "síndrome de abuso de ginseng") também foram relatadas.<sup>[18]</sup> Casos de lesão hepática e episódios maníacos agudos foram associados ao uso de ginseng.<sup>[18]</sup> A variação na eficácia ergogênica do ginseng, sendo mais notável em populações específicas (não treinados, >40 anos), sugere que o usuário deve considerar seu próprio perfil.</p>
+                <p class="mb-2">Precauções e contraindicações incluem câncer de mama, diabetes, cirurgia recente (cautela), pressão alta e gravidez ou amamentação (devido à falta de dados de segurança).<sup>[2, 18]</sup> Existem interações conhecidas com medicamentos como digoxina, diuréticos, IMAOs, medicamentos para pressão alta ou problemas cardíacos (diltiazem, nifedipina, verapamil), e varfarina.<sup>[2]</sup> Também pode interagir com agentes antiplaquetários/anticoagulantes (aumentando o risco de sangramento), atorvastatina (risco de lesão hepática), fexofenadina, imatinibe (efeito hepatotóxico), AINEs, fenelzina, salicilatos e agentes trombolíticos.<sup>[18]</sup> A longa lista de efeitos colaterais e interações exige uma forte recomendação para consulta médica, especialmente para quem já utiliza outros medicamentos.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Ginseng Indiano (Ashwagandha - Withania somnifera)</h3>
+                <p class="mb-2">Ashwagandha, também conhecida como <i>Withania somnifera</i> ou "Ginseng Indiano", é uma pequena planta lenhosa com flores amarelas, nativa da Índia e do Norte da África. É classificada como um adaptógeno, o que significa que auxilia o corpo a gerenciar o estresse.<sup>[19, 20]</sup></p>
+                <p class="mb-2">Esta erva é mais conhecida por seus efeitos redutores de estresse, ajudando a diminuir os níveis de cortisol, o hormônio do estresse.<sup>[19, 20, 21]</sup> Contribui para a redução da ansiedade e melhora a qualidade do sono e o estado de alerta ao acordar.<sup>[19, 20, 21, 22]</sup> No que tange ao ganho de massa muscular e força, a Ashwagandha pode aumentar a massa e a força muscular. Um estudo demonstrou um aumento significativo da força da parte superior e inferior do corpo quando combinada com treinamento de resistência.<sup>[19, 20, 21]</sup> Para o desempenho atlético, pode melhorar a performance física, incluindo força e o uso de oxigênio durante o exercício (VO2 max) <sup>[20, 21]</sup>, e pode auxiliar na redução da fadiga e na melhoria da recuperação pós-exercício.<sup>[20]</sup> A Ashwagandha contribui para a vitalidade geral através da redução do estresse e da melhoria do sono.<sup>[19, 20, 21]</sup> Outros benefícios incluem o aumento da fertilidade masculina (testosterona, motilidade e contagem de espermatozoides), a diminuição da inflamação, o impulso da imunidade, a melhoria da memória e do foco, e propriedades neuroproteutoras.<sup>[19, 20, 21, 22]</sup></p>
+                <p class="mb-2">A dosagem geralmente recomendada é de 250-500 mg por dia, por pelo menos um mês.<sup>[19]</sup> Para estresse e ansiedade, doses de 225-600 mg por dia, por 8 semanas, têm sido eficazes.<sup>[19, 20]</sup> Para força muscular, 500 mg de extrato combinados com treinamento de resistência foram utilizados em um estudo.<sup>[19]</sup> Para testosterona e desejo sexual, 300 mg de extrato de raiz duas vezes ao dia foram estudados.<sup>[19]</sup></p>
+                <p class="mb-2">Os efeitos colaterais podem incluir dor de estômago, fezes soltas, náuseas, sonolência e dor de cabeça.<sup>[19, 20]</sup> Embora raros, efeitos mais graves como danos ao fígado (manifestados por icterícia) foram relatados.<sup>[19, 20]</sup> A Ashwagandha é um adaptógeno promissor para os objetivos do usuário, com evidências para estresse, fadiga, energia e, diretamente, para ganho de massa muscular e força. A capacidade de reduzir o cortisol <sup>[19, 21]</sup> é um mecanismo chave que se traduz em melhor recuperação e disposição.</p>
+                <p class="mb-2">Precauções e contraindicações incluem gravidez (altas doses podem causar aborto espontâneo), amamentação, doenças autoimunes (lúpus, artrite reumatoide, diabetes tipo 1, tireoidite de Hashimoto) e doença hepática preexistente.<sup>[19, 20, 22]</sup> A Ashwagandha pode interagir com certos medicamentos, aumentando a sonolência.<sup>[19, 20, 22]</sup> As advertências sobre doenças autoimunes e gravidez são vitais para a segurança, reforçando a necessidade de consulta médica.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Feno Grego (Trigonella foenum-graecum)</h3>
+                <p class="mb-2">O Feno Grego é uma erva semelhante ao trevo, nativa do Mediterrâneo, Europa e Ásia. Suas sementes possuem um sabor similar ao xarope de bordo.<sup>[23]</sup></p>
+                <p class="mb-2">Alguns estudos sugerem que o Feno Grego pode aumentar os níveis de testosterona e, quando combinado com treinamento de resistência, levar a aumentos significativos na força muscular, resistência muscular, desempenho atlético e massa corporal magra, com redução da gordura corporal.<sup>[24, 25]</sup> No entanto, um estudo mais recente (2024) não encontrou aumento nos níveis de testosterona plasmática.<sup>[25]</sup> Parece melhorar a capacidade e o interesse sexual em homens e mulheres.<sup>[23]</sup> O Feno Grego também ajuda a diminuir os níveis de açúcar no sangue em pessoas com diabetes.<sup>[23, 24, 25]</sup></p>
+                <p class="mb-2">A dosagem mais comum da semente em pó é de 5-10 gramas por via oral diariamente, por até 3 anos. Extratos de sementes foram utilizados em doses de 0.6-1.2 gramas por via oral diariamente.<sup>[23]</sup> Para pesquisas baseadas em testosterona, doses de 250-600 mg de extrato de Feno Grego foram empregadas.<sup>[24]</sup> Os suplementos devem ser tomados antes ou com as refeições para reduzir o desconforto digestivo.<sup>[25]</sup> Dada sua capacidade de auxiliar no controle do açúcar no sangue, pode ser benéfico tomá-lo com a refeição de maior teor de carboidratos do dia.<sup>[24]</sup></p>
+                <p class="mb-2">Efeitos colaterais podem incluir diarreia, dor de estômago, inchaço e gases.<sup>[23]</sup> Reações alérgicas também podem ocorrer.<sup>[23]</sup> Alguns usuários relatam uma redução do apetite e um odor corporal estranho e levemente adocicado.<sup>[24]</sup> Doses muito altas podem causar efeitos adversos graves, incluindo danos ao DNA, diminuição da fertilidade e problemas neurológicos.<sup>[24]</sup></p>
+                <p class="mb-2">O Feno Grego pode interagir com medicamentos para diabetes (podendo baixar demais o açúcar no sangue), medicamentos que retardam a coagulação sanguínea (aumentando o risco de hematomas e sangramentos, como varfarina e clopidogrel), teofilina (reduzindo sua absorção), metoprolol (causando queda excessiva da pressão arterial), fenitoína (diminuindo seus níveis) e sildenafil (reduzindo seus níveis).<sup>[23, 24, 25]</sup></p>
+                <p class="mb-2">A controvérsia sobre o efeito do Feno Grego na testosterona <sup>[25]</sup> é um ponto crucial. Embora alguns estudos mostrem um aumento, outros não. Isso significa que o usuário não deve esperar um aumento garantido na testosterona ou no ganho de massa muscular apenas com o Feno Grego. A relevância para o ganho de massa muscular é mais provável em um contexto de treinamento de resistência, onde pode auxiliar na força e recuperação, mas não como um agente anabólico direto.<sup>[24, 25]</sup> As interações com medicamentos para diabetes e anticoagulantes são de alto risco e exigem consulta médica.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Maca Peruana Preta (Lepidium meyenii)</h3>
+                <p class="mb-2">A Maca Peruana Preta, ou Maca Negra, é a forma mais rara e cara da raiz de maca, nativa do Peru.<sup>[26]</sup></p>
+                <p class="mb-2">É considerada um adaptógeno, o que significa que pode auxiliar o corpo a se adaptar e lidar com o estresse, equilibrando hormônios e apoiando as glândulas adrenais.<sup>[26]</sup> Ao apoiar a resposta ao estresse, a maca pode indiretamente aumentar a energia, a resistência e a resiliência ao estresse.<sup>[26]</sup> Tradicionalmente, a maca tem sido utilizada como afrodisíaco em muitas culturas <sup>[26]</sup>, e algumas pessoas relatam aumento do desejo e satisfação sexual após a sua inclusão na rotina.<sup>[26]</sup> Pode também ajudar a melhorar o humor.<sup>[26]</sup> Um estudo observou que a maca ajudou a melhorar a qualidade do sêmen e a motilidade dos espermatozoides, fatores importantes na fertilidade masculina.<sup>[26]</sup> Especificamente, a maca preta demonstrou aumentar a espermatogênese e melhorar a contagem e motilidade dos espermatozoides em estudos com animais.<sup>[27]</sup></p>
+                <p class="mb-2">A maca está disponível comercialmente em diversas formas, incluindo pó, líquido, comprimidos e cápsulas.<sup>[27]</sup> A maioria dos sites comerciais recomenda uma dose diária de 1 cápsula de 450 mg de extrato de maca seca, tomada 3 vezes ao dia com alimentos.<sup>[27]</sup> Pesquisas indicam que é segura em quantidades de até três gramas por dia, por um período não superior a quatro meses.<sup>[26]</sup> Recomenda-se iniciar com a dosagem mais baixa e aumentar gradualmente, nunca excedendo a dose recomendada pelo fabricante.<sup>[26]</sup></p>
+                <p class="mb-2">A maca é geralmente considerada segura para a maioria das pessoas, mas pode potencialmente causar dores de cabeça, problemas gastrointestinais ou insônia.<sup>[26]</sup> É fortemente aconselhável consultar um profissional de saúde antes de consumir maca, especialmente se estiver tomando medicamentos prescritos, pois alguns suplementos herbais podem afetar a forma como os medicamentos funcionam.<sup>[26]</sup> A maca não deve ser utilizada por pessoas com condições de saúde sensíveis a hormônios (como PSA elevado, câncer de mama, útero, endométrio ou ovário), doença renal ou hepática, problemas de tireoide, ou por gestantes e lactantes.<sup>[26, 27]</sup> Pacientes com condições da tireoide devem evitar a maca, pois os glucosinolatos em excesso, combinados com uma dieta pobre em iodo, podem causar bócio.<sup>[27]</sup> Não há interações medicamentosas bem documentadas para a maca.<sup>[27]</sup></p>
+                <p class="mb-2">A maca preta, em particular, é associada a efeitos no ganho muscular, fertilidade e densidade óssea.<sup>[26]</sup> Sua classificação como adaptógeno e o efeito indireto na energia e resistência através do controle do estresse <sup>[26]</sup> são relevantes para o usuário. No entanto, a ausência de estudos clínicos robustos em humanos para ganho de massa muscular e os riscos para condições hormonais e tireoidianas <sup>[26, 27]</sup> exigem cautela e supervisão médica.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Funcho (Foeniculum vulgare)</h3>
+                <p class="mb-2">O Funcho, também conhecido como <i>Foeniculum Vulgare</i> ou erva-doce, é uma planta medicinal amplamente utilizada, nativa da região do Mediterrâneo.<sup>[3, 28]</sup></p>
+                <p class="mb-2">Tradicionalmente, o Funcho é empregado como auxiliar digestivo <sup>[3]</sup>, e pode ajudar a relaxar os músculos lisos do sistema gastrointestinal, reduzindo gases, inchaço e indigestão.<sup>[28]</sup> Um estudo de 2022 apoia os benefícios do funcho para a saúde digestiva, mostrando que o extrato de semente de funcho ajudou a proteger e fortalecer o revestimento intestinal em células cultivadas em laboratório e em camundongos, sugerindo sua utilidade no tratamento de doenças inflamatórias intestinais (DII).<sup>[28]</sup> O Funcho também possui propriedades anti-inflamatórias, analgésicas e antioxidantes.<sup>[3]</sup> Pode auxiliar no alívio de dores menstruais (dismenorreia), combatendo infecções e regulando o açúcar no sangue.<sup>[28]</sup></p>
+                <p class="mb-2">As formas de consumo incluem chá (1-2 gramas de semente triturada em 150 ml de água fervente), tintura (5.75 gramas por dia via oral), óleo de funcho (0.1-0.6 ml, não por mais de 2 semanas) e cápsulas (1-2 cápsulas de 480-960 mg, três vezes ao dia, preferencialmente com alimentos).<sup>[3]</sup></p>
+                <p class="mb-2">O Funcho não possui interações graves ou sérias conhecidas com medicamentos, mas apresenta interações moderadas com pelo menos 78 medicamentos diferentes.<sup>[3]</sup> Interações leves incluem anamu, ciprofloxacina, danshen e garra do diabo.<sup>[3]</sup></p>
+                <p class="mb-2">Precauções incluem evitar o uso em caso de hipersensibilidade a cenouras, aipo ou artemísia.<sup>[3]</sup> Não deve ser usado em conjunto com antibióticos.<sup>[3]</sup> Durante a gravidez, apenas o mel de funcho e as infusões de semente de funcho devem ser utilizadas.<sup>[3]</sup> Para crianças, apenas o mel de funcho é recomendado.<sup>[3]</sup> Indivíduos com epilepsia ou distúrbios convulsivos devem ter cautela.<sup>[3]</sup> O uso prolongado ou em grandes quantidades deve ser evitado.<sup>[3]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações sobre benefícios diretos do Funcho para ganho de massa muscular, energia, estresse ou fadiga.<sup>[3]</sup> Embora a melhoria da digestão e os efeitos anti-inflamatórios possam indiretamente contribuir para o bem-estar geral, que por sua vez pode apoiar o desempenho atlético e reduzir a fadiga, esses não são benefícios primários para os objetivos do usuário. A principal contribuição do Funcho para o bem-estar geral do usuário seria através da saúde digestiva, o que é fundamental para a absorção de nutrientes e, consequentemente, para a energia e recuperação.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Psyllium (Plantago ovata)</h3>
+                <p class="mb-2">Psyllium é um tipo de fibra solúvel derivada das cascas da semente de psyllium, utilizada como laxante formador de massa.<sup>[29, 30]</sup></p>
+                <p class="mb-2">Os benefícios potenciais do pó de Psyllium incluem o alívio da constipação, a redução do colesterol, a melhoria dos sintomas da Síndrome do Intestino Irritável (SII), a promoção da saciedade e a melhoria dos níveis de açúcar no sangue.<sup>[29, 30, 31]</sup> O Psyllium aumenta o peso e o volume das fezes, o que estimula as contrações intestinais (peristaltismo).<sup>[29]</sup> Foi demonstrado que a incorporação de fibra solúvel, como o psyllium, melhora a constipação.<sup>[29]</sup> Um estudo de 2019 indicou que o psyllium foi tão eficaz quanto um medicamento para constipação persistente.<sup>[29]</sup> A fibra solúvel, incluindo o psyllium, pode interferir na absorção de ácidos biliares nos intestinos, o que leva à diminuição dos níveis de colesterol.<sup>[29, 30, 31]</sup> Pode ajudar a gerenciar o açúcar no sangue em pessoas com diabetes tipo 2, retardando a absorção de glicose nos intestinos.<sup>[29, 30, 31]</sup> A fibra solúvel também pode ajudar a promover a saciedade, diminuindo a fome entre as refeições e o risco de comer em excesso.<sup>[29, 30, 31]</sup> No entanto, uma análise de 2020 concluiu que a suplementação com psyllium não teve efeito notável no peso corporal, IMC ou circunferência da cintura.<sup>[29, 30]</sup></p>
+                <p class="mb-2">Não há uma diretriz universal para o uso de psyllium. Geralmente, os fabricantes recomendam tomá-lo antes de uma refeição, misturado com um copo de 240 ml de água ou suco.<sup>[29]</sup> Para constipação, estudos recomendam 5 a 10 gramas diárias em uma única dose.<sup>[29]</sup></p>
+                <p class="mb-2">Os efeitos colaterais do pó de psyllium tendem a ser leves e incluem gases e inchaço.<sup>[29, 32]</sup> Reações alérgicas, embora incomuns, foram relatadas.<sup>[29, 32]</sup></p>
+                <p class="mb-2">O psyllium pode interagir com vários medicamentos, afetando sua absorção. Medicamentos de preocupação incluem Tegretol (carbamazepina), Lanoxin (digoxina), suplementos de ferro, lítio, metformina e Zyprexa (olanzapina).<sup>[29, 32]</sup> É crucial informar o profissional de saúde sobre todos os medicamentos antes de iniciar qualquer novo suplemento.<sup>[29]</sup></p>
+                <p class="mb-2">Suplementos de psyllium não são adequados para todos e não devem ser tomados por crianças (a menos que recomendado por um pediatra), indivíduos com espasmos intestinais ou histórico de obstrução intestinal, pessoas com histórico de câncer de cólon ou reto, aqueles alérgicos a psyllium, ou pessoas com fenilcetonúria (PKU).<sup>[29]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações sobre benefícios diretos do psyllium para ganho de massa muscular, energia, estresse ou fadiga.<sup>[29, 30, 31]</sup> Sua principal contribuição para o usuário seria através da saúde digestiva e estabilidade do açúcar no sangue, o que pode indiretamente apoiar a energia e o bem-estar geral, mas não é um impulsionador direto de desempenho atlético ou massa muscular.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Malva (Malva sylvestris)</h3>
+                <p class="mb-2">A planta Malva, também conhecida como malva-comum, possui muitas aplicações tradicionais e tem sido consumida desde 3000 a.C..<sup>[33, 34]</sup> É nativa da Europa, Norte da África e Ásia, e tem uma longa história de uso na região do Mediterrâneo como alimento e por suas potenciais propriedades terapêuticas.<sup>[33, 34]</sup></p>
+                <p class="mb-2">A Malva tem sido tradicionalmente utilizada como anti-inflamatório para o trato respiratório, trato gastrointestinal e pele.<sup>[34]</sup> Dados de ensaios clínicos limitados focam principalmente em suas propriedades anti-inflamatórias para condições de pele, orais e faríngeas.<sup>[34]</sup> A Comissão E Alemã aprovou a malva para o tratamento de irritações da mucosa oral e faríngea, bem como para tosse seca.<sup>[34]</sup> A Malva também pode ser consumida como alimento para tratar constipação ou desconforto gastrointestinal similar.<sup>[33, 34]</sup> Suas folhas, em particular, possuem propriedades antioxidantes, anti-inflamatórias e de integridade do tecido cutâneo.<sup>[33, 34]</sup></p>
+                <p class="mb-2">A dosagem primária da malva é em produtos de chá comerciais.<sup>[34]</sup> Infusões de ervas podem ser feitas com 1-3 colheres de chá de folha e flor diariamente, em infusão por 15-30 minutos. Ao usar material vegetal fresco, a quantidade deve ser dobrada.<sup>[35]</sup> Uma tintura pode ser feita, com dosagem variando conforme a necessidade, mas tipicamente 25-30 gotas, 3 vezes ao dia.<sup>[35]</sup></p>
+                <p class="mb-2">Não foram relatadas interações bem documentadas para a malva.<sup>[34]</sup> Precauções incluem evitar o uso em caso de hipersensibilidade a cenouras, aipo ou artemísia.<sup>[34]</sup> Não deve ser usado em conjunto com antibióticos.<sup>[3]</sup> Durante a gravidez, apenas o mel de funcho e as infusões de semente de funcho devem ser utilizadas.<sup>[3]</sup> Para crianças, apenas o mel de funcho é recomendado.<sup>[3]</sup> Indivíduos com epilepsia ou distúrbios convulsivos devem ter cautela.<sup>[3]</sup> O uso prolongado ou em grandes quantidades deve ser evitado.<sup>[3]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações sobre benefícios diretos da Malva para ganho de massa muscular, energia, estresse ou fadiga.<sup>[34, 35, 36]</sup> Embora suas propriedades anti-inflamatórias e de suporte digestivo possam indiretamente contribuir para o bem-estar geral, o que pode auxiliar na recuperação e disposição, não é um suplemento primário para os objetivos de desempenho físico do usuário.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Damiana (Turnera diffusa)</h3>
+                <p class="mb-2">Damiana (<i>Turnera diffusa</i>) é um arbusto selvagem que cresce no México, América Central e Índias Ocidentais. A folha e o caule da planta são utilizados para fazer medicamentos.<sup>[37]</sup></p>
+                <p class="mb-2">A Damiana contém substâncias químicas que podem melhorar a saúde do estômago e reduzir úlceras.<sup>[37]</sup> Também pode ter efeitos afrodisíacos.<sup>[37]</sup> As pessoas utilizam a damiana para diversas condições, incluindo depressão, indigestão, obesidade e disfunção sexual, mas não há evidências científicas sólidas para apoiar esses usos.<sup>[37, 38]</sup></p>
+                <p class="mb-2">Não há informações confiáveis suficientes para determinar uma dose apropriada de damiana.<sup>[37]</sup> É crucial lembrar que produtos naturais nem sempre são seguros, e as dosagens podem ser importantes. É fundamental seguir as instruções dos rótulos dos produtos e consultar um profissional de saúde antes de usar.<sup>[37]</sup></p>
+                <p class="mb-2">A Damiana pode interagir com medicamentos para diabetes (antidiabéticos), podendo reduzir os níveis de açúcar no sangue. A combinação com esses medicamentos pode causar uma queda excessiva da glicemia, sendo aconselhável o monitoramento rigoroso do açúcar no sangue.<sup>[37, 38]</sup> Além disso, deve-se evitar o uso de damiana junto com outros suplementos herbais/de saúde que podem diminuir o açúcar no sangue, como ácido alfa-lipóico, cromo, garra do diabo, feno-grego, alho, goma guar, castanha-da-índia, <i>Panax ginseng</i>, psyllium e ginseng siberiano.<sup>[38]</sup></p>
+                <p class="mb-2">Em termos de precauções, a Damiana é comumente consumida em alimentos e é possivelmente segura quando utilizada em maiores quantidades como medicamento, com efeitos colaterais que parecem ser raros.<sup>[37]</sup> No entanto, não há informações confiáveis suficientes para determinar se é segura durante a gravidez ou amamentação; portanto, é aconselhável evitar o uso nestes períodos.<sup>[37]</sup> A Damiana pode afetar os níveis de açúcar no sangue, o que pode interferir no controle da glicemia durante e após a cirurgia. Recomenda-se interromper o uso de damiana pelo menos 2 semanas antes de qualquer cirurgia agendada.<sup>[37, 38]</sup> Efeitos colaterais graves, embora raros, podem incluir convulsões, dificuldade para respirar, febre, náuseas, vômitos, alterações no estado mental (agitação, confusão), dificuldade para engolir, salivação excessiva, perda de movimento em qualquer parte do corpo ou espasmos musculares dolorosos.<sup>[38]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações detalhadas sobre os benefícios específicos da damiana para energia ou humor, além de seu uso geral para depressão, que é notado como carente de evidências científicas.<sup>[37]</sup> Para os objetivos do usuário, a Damiana não apresenta benefícios diretos para ganho de massa muscular ou desempenho atlético, e suas alegações de energia e humor são insuficientemente comprovadas.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Cogumelo Maitake (Grifola frondosa)</h3>
+                <p class="mb-2">O Cogumelo Maitake, também conhecido como <i>Grifola frondosa</i> ou "Hen of the Woods", é um cogumelo adaptogênico potente, valorizado por sua capacidade de apoiar a saúde imunológica, regular os níveis de açúcar no sangue e aumentar a vitalidade geral.<sup>[39, 40]</sup> Tem sido consumido como alimento e utilizado para fins medicinais na Ásia por milhares de anos.<sup>[40]</sup></p>
+                <p class="mb-2">O Maitake é rico em beta-glucanos, açúcares complexos que ativam e modulam o sistema imunológico, estimulando células imunes importantes como macrófagos e células <i>natural killer</i> (NK).<sup>[39, 41]</sup> Isso ajuda o corpo a se defender contra infecções e doenças, o que é crucial para atletas manterem a saúde e a consistência nos treinos.<sup>[39]</sup> Uma das propriedades mais documentadas do Maitake é sua capacidade de apoiar níveis saudáveis de açúcar no sangue, podendo melhorar a sensibilidade à insulina e o metabolismo da glicose.<sup>[39, 40]</sup> Como adaptógeno, o Maitake ajuda o corpo a se adaptar ao estresse e a restaurar o equilíbrio. O uso regular pode ajudar a reduzir a fadiga, melhorar os níveis de energia e apoiar o bem-estar geral, especialmente em períodos de estresse físico ou emocional.<sup>[39]</sup> O Maitake contém uma variedade de antioxidantes que neutralizam os radicais livres e reduzem o estresse oxidativo, contribuindo para a saúde celular, redução da inflamação e resiliência imunológica.<sup>[39]</sup> Pesquisas preliminares indicam que o Maitake pode apoiar um metabolismo saudável e a oxidação de gorduras, potencialmente auxiliando no controle de peso quando combinado com dieta e exercício.<sup>[39]</sup></p>
+                <p class="mb-2">Não há informações científicas suficientes para determinar uma faixa de doses apropriada para o cogumelo Maitake.<sup>[40]</sup> A dose apropriada depende de fatores como idade, saúde e outras condições do usuário.<sup>[40]</sup> O Maitake pode ser encontrado em cápsulas, pós (ideais para <i>smoothies</i>, chás ou sopas) e misturas com outros cogumelos funcionais.<sup>[39]</sup></p>
+                <p class="mb-2">O Maitake é geralmente seguro para a maioria das pessoas e bem tolerado em doses apropriadas.<sup>[39]</sup> No entanto, pode interagir com medicamentos para diabetes (podendo diminuir o açúcar no sangue excessivamente), medicamentos para pressão alta (podendo causar hipotensão) e varfarina (aumentando os efeitos de afinamento do sangue e o risco de sangramento).<sup>[40, 42]</sup> É aconselhável evitar o uso durante a gravidez e amamentação devido à falta de informações confiáveis sobre sua segurança.<sup>[40]</sup> Também é recomendado interromper o uso pelo menos 2 semanas antes de qualquer cirurgia agendada, devido ao seu potencial de afetar os níveis de açúcar no sangue.<sup>[40]</sup></p>
+                <p class="mb-2">Embora o Maitake seja utilizado para a síndrome de fadiga crônica <sup>[40]</sup>, mais evidências são necessárias para classificar sua eficácia para este uso. Para os objetivos do usuário, o Maitake oferece benefícios indiretos significativos para energia e redução da fadiga através de suas propriedades adaptogênicas e de suporte imunológico.<sup>[39]</sup> Um sistema imunológico robusto e a capacidade de gerenciar o estresse são fundamentais para atletas, pois reduzem o tempo de inatividade devido a doenças e permitem um treinamento consistente.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Cogumelo Shiitake (Lentinula edodes)</h3>
+                <p class="mb-2">O Cogumelo Shiitake é um fungo que tem sido consumido como alimento e seu extrato utilizado como medicamento. É valorizado não apenas por seus usos culinários, mas também por seus potenciais benefícios à saúde, incluindo o reforço do sistema imunológico e o suporte à saúde do coração.<sup>[43, 44]</sup></p>
+                <p class="mb-2">Os Shiitake são uma excelente fonte de proteína, superando qualquer outro vegetal em conteúdo proteico. Contêm oito dos nove aminoácidos essenciais, que são cruciais para melhorar e regular o crescimento muscular, aumentar a resistência, reduzir a fadiga e aprimorar o foco mental.<sup>[45]</sup> Leucina, um aminoácido presente nos Shiitake, é valorizada por fisiculturistas por sua capacidade de aumentar o desempenho atlético e a massa muscular.<sup>[45]</sup></p>
+                <p class="mb-2">Os Shiitake contêm eritadenina, um composto conhecido por reduzir os níveis de colesterol no sangue, e beta-glucanos que reduzem a inflamação e ajudam a prevenir a absorção de colesterol pelos intestinos, contribuindo para a saúde cardiovascular.<sup>[43, 44]</sup> São ricos em polissacarídeos como lentinanas e outros beta-glucanos, que protegem contra danos celulares, apoiam o sistema imunológico e aumentam a produção de glóbulos brancos para combater micróbios. Os polissacarídeos também possuem propriedades anti-inflamatórias.<sup>[43, 44, 45]</sup> Um sistema imunológico forte é vital para atletas se recuperarem de treinos intensos e prevenirem doenças que poderiam levar à fadiga e prejudicar o desempenho.<sup>[45]</sup></p>
+                <p class="mb-2">Os Shiitake são uma das melhores fontes naturais de cobre, um mineral essencial para vasos sanguíneos e ossos saudáveis, e para o suporte imunológico.<sup>[43]</sup> Também são ricos em selênio e vitaminas do complexo B, essenciais para a produção de energia e metabolismo.<sup>[43, 44, 45]</sup> A presença de triptofano e fenilalanina nos Shiitake pode auxiliar na regulação do humor e na resposta ao estresse, contribuindo para melhor qualidade do sono e redução da fadiga.<sup>[45]</sup></p>
+                <p class="mb-2">Não há informações científicas suficientes para determinar uma faixa de doses apropriada para o cogumelo Shiitake.<sup>[43, 46]</sup></p>
+                <p class="mb-2">O consumo de Shiitake é provavelmente seguro em quantidades alimentares, mas possivelmente inseguro em quantidades medicinais.<sup>[46]</sup> Pode causar desconforto estomacal, anormalidades sanguíneas e inchaço da pele.<sup>[46]</sup> Também pode aumentar a sensibilidade ao sol, causar reações alérgicas na pele e problemas respiratórios.<sup>[46]</sup> Pessoas com doenças autoimunes (como esclerose múltipla, lúpus, artrite reumatoide) devem evitar o Shiitake, pois ele pode aumentar a atividade do sistema imunológico, o que poderia agravar os sintomas.<sup>[46]</sup> O Shiitake pode diminuir a eficácia de medicamentos imunossupressores.<sup>[46]</sup></p>
+                <p class="mb-2">Embora as fontes não forneçam informações diretas sobre os benefícios do Shiitake para o desempenho atlético, energia, estresse ou fadiga <sup>[43]</sup>, seus benefícios indiretos são significativos. A riqueza em proteínas e aminoácidos essenciais, especialmente leucina, apoia diretamente o crescimento muscular e a recuperação.<sup>[45]</sup> Além disso, o suporte ao sistema imunológico e as propriedades antioxidantes e anti-inflamatórias contribuem para a redução da fadiga e uma melhor recuperação pós-exercício.<sup>[44, 45]</sup> Os <i>B vitamins</i> e o cobre auxiliam na produção de energia, enquanto o triptofano e a fenilalanina podem melhorar o humor e a qualidade do sono, o que indiretamente impacta os níveis de energia e a capacidade de lidar com o estresse.<sup>[45]</sup></p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Raiz de Burdock (Arctium lappa)</h3>
+                <p class="mb-2">A Raiz de Burdock (<i>Arctium lappa</i>), também conhecida como bardana, é uma erva medicinal com uso tradicional na Europa e Ásia, e naturalizada nos Estados Unidos. É valorizada por suas vitaminas, minerais, fibras, proteínas e antioxidantes.<sup>[4, 47]</sup></p>
+                <p class="mb-2">A Raiz de Burdock tem sido reconhecida como um agente desintoxicante na medicina tradicional chinesa por centenas de anos.<sup>[4]</sup> É utilizada para aumentar o fluxo urinário, combater germes, reduzir a febre e "purificar" o sangue.<sup>[48]</sup> Possui efeitos anti-inflamatórios e antioxidantes.<sup>[4]</sup> Estudos <i>in vitro</i> e em animais demonstraram sua atividade contra vários patógenos humanos, incluindo bactérias, fungos, protozoários e vírus.<sup>[4]</sup> Pesquisas preliminares sugerem que a ingestão de massa preparada com raiz de burdock seca pode prevenir picos de açúcar no sangue após as refeições em pessoas com diabetes.<sup>[48]</sup> Um estudo em roedores indicou que um composto da burdock, a arctigenina, "eficientemente aumentou a resistência de camundongos sedentários na esteira", sugerindo um potencial para a resistência física.<sup>[4]</sup> Também é promovida como afrodisíaco e usada topicamente para problemas de pele como acne e psoríase.<sup>[4, 48]</sup></p>
+                <p class="mb-2">Não há evidências clínicas suficientes para guiar a dosagem da burdock.<sup>[4]</sup> Doses relatadas incluem 6 g/dia de chá da raiz de burdock e 12 g/dia de um extrato de fruta de burdock para câncer de pâncreas avançado.<sup>[4]</sup></p>
+                <p class="mb-2">A burdock é geralmente considerada um produto alimentar seguro e comestível, mas estudos de toxicologia são limitados.<sup>[4]</sup> Pode aumentar o risco de sangramento em pessoas com distúrbios hemorrágicos.<sup>[48]</sup> Pode causar reações alérgicas em pessoas sensíveis à família Asteraceae/Compositae (que inclui ambrósia, crisântemos, margaridas).<sup>[48]</sup> Alguns dados sugerem que a burdock pode diminuir os níveis de açúcar no sangue, o que pode ser problemático para diabéticos que já tomam medicamentos para baixar o açúcar.<sup>[48]</sup> Recomenda-se interromper o uso pelo menos 2 semanas antes de uma cirurgia agendada devido ao potencial de aumentar o risco de sangramento.<sup>[48]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações diretas sobre os benefícios da raiz de burdock para ganho de massa muscular, energia, estresse ou fadiga.<sup>[4, 47, 49]</sup> No entanto, suas propriedades antioxidantes e anti-inflamatórias podem indiretamente apoiar a recuperação e o bem-estar geral, o que é benéfico para o desempenho físico. A menção de que a arctigenina "aumentou a resistência de camundongos" <sup>[4]</sup> sugere um potencial para a resistência, mas isso não foi comprovado em humanos para os objetivos do usuário.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Tongkat Ali (Eurycoma longifolia Jack)</h3>
+                <p class="mb-2">Tongkat Ali, também conhecida como <i>Eurycoma longifolia</i> ou <i>longjack</i>, é um remédio herbal derivado das raízes de uma árvore arbustiva verde nativa do Sudeste Asiático. Tem sido tradicionalmente utilizada por séculos para tratar várias doenças, incluindo febres, disfunção erétil e infecções bacterianas.<sup>[5]</sup></p>
+                <p class="mb-2">Tongkat Ali tem o potencial de aumentar os níveis de testosterona, o que pode ajudar a abordar questões como baixa libido, disfunção erétil e infertilidade.<sup>[5]</sup> Um estudo de 2012 em homens mais velhos com baixa testosterona mostrou que 200 mg de extrato de tongkat ali por dia aumentou significativamente os níveis de testosterona para valores normais em mais de 90% dos participantes.<sup>[5]</sup> Também pode ajudar a reduzir os hormônios do estresse, diminuir a ansiedade e melhorar o humor.<sup>[5]</sup> Um estudo de 2013 em adultos com estresse moderado mostrou que 200 mg de extrato de tongkat ali por dia reduziram os níveis de cortisol salivar em 16%.<sup>[5]</sup> Existem alegações de que o tongkat ali pode impulsionar o desempenho atlético e aumentar a massa muscular devido a compostos chamados quassinoides, que podem ajudar o corpo a usar a energia de forma mais eficiente, reduzir a fadiga e melhorar a resistência.<sup>[5]</sup> Um estudo de 2014 em adultos mais velhos ativos encontrou um aumento significativo na força muscular com 400 mg de extrato de tongkat ali diariamente.<sup>[5]</sup></p>
+                <p class="mb-2">A dosagem recomendada de extrato padronizado (2-3% eurycomanona) é de 200-400 mg diários.<sup>[50]</sup> Alguns estudos sugerem que até 1.2 gramas por dia são seguros, mas esta quantidade não foi amplamente pesquisada.<sup>[5]</sup> Os efeitos iniciais podem ser observados em 1-2 semanas, com resultados ótimos em 4-8 semanas.<sup>[50]</sup></p>
+                <p class="mb-2">Os efeitos colaterais são geralmente bem tolerados, com insônia ocasional e aumento da frequência cardíaca.<sup>[50]</sup> No entanto, um relatório de 2021 da Autoridade Europeia para a Segurança dos Alimentos (EFSA) alertou que uma dose alta (2.000 mg/kg de peso corporal) de extrato de tongkat ali pode causar danos ao DNA dos tecidos do estômago e duodeno.<sup>[5]</sup> Um estudo de 2006 encontrou que 26% dos suplementos de tongkat ali da Malásia tinham níveis de mercúrio acima do limite recomendado.<sup>[5]</sup> Não há informações suficientes sobre o uso a longo prazo.<sup>[5]</sup></p>
+                <p class="mb-2">O Tongkat Ali pode ser combinado com Zinco, Rhodiola, L-Teanina, Ashwagandha e Creatina para apoiar o equilíbrio hormonal e o crescimento muscular.<sup>[50, 51, 52]</sup> A combinação com Fenogrego, Ashwagandha, Maca, Zinco, Vitamina D, Vitamina A, Vitamina K2, Cobre, Selênio e extrato de pimenta preta (BioPerine) também é sugerida.<sup>[52]</sup></p>
+                <p class="mb-2">A pesquisa sobre o Tongkat Ali é promissora para testosterona, estresse e desempenho atlético, mas ainda é limitada e foca no uso a curto prazo.<sup>[5]</sup> As preocupações com danos ao DNA e contaminação por mercúrio <sup>[5]</sup> são sérias e exigem que o usuário procure marcas com certificação de terceiros. A sugestão de combinações <sup>[52]</sup> é útil para o usuário que busca sinergia.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Fadogia Agrestis (Fadogia agrestis)</h3>
+                <p class="mb-2">Fadogia Agrestis é uma planta da Nigéria, e seu caule é utilizado para fins medicinais.<sup>[6]</sup></p>
+                <p class="mb-2">É utilizada para tratar disfunção erétil (DE), aumentar o desejo sexual, melhorar o desempenho atlético e apoiar a construção muscular, além de ser usada para tratar malária.<sup>[6]</sup> A Fadogia Agrestis está ganhando popularidade entre atletas e fisiculturistas como uma alternativa natural aos esteroides anabolizantes.<sup>[6]</sup> Pesquisas em animais sugerem que pode aumentar comportamentos sexuais e elevar os níveis do hormônio masculino testosterona, mas não se sabe se esses efeitos ocorrem em pessoas.<sup>[6]</sup> Acredita-se que seus compostos bioativos, alcaloides e saponinas, apoiam o equilíbrio hormonal estimulando o hormônio luteinizante (LH), que sinaliza os testículos para produzir mais testosterona.<sup>[50]</sup> Também é considerada capaz de melhorar o desempenho atlético e a recuperação, promovendo o crescimento muscular e reduzindo a fadiga.<sup>[50]</sup></p>
+                <p class="mb-2">Não há informações científicas suficientes para determinar uma faixa de doses apropriada para a Fadogia Agrestis.<sup>[6]</sup> A dosagem recomendada de pó bruto é de 425-850 mg diários, mas a padronização ainda não foi estabelecida.<sup>[50]</sup> Relatos anedóticos sugerem um início de efeitos em 1-3 semanas.<sup>[50]</sup></p>
+                <p class="mb-2">Não há informações suficientes para saber se a Fadogia Agrestis é segura ou quais seriam seus possíveis efeitos colaterares.<sup>[6]</sup> Dados de segurança são limitados, e há preocupações potenciais sobre efeitos a longo prazo em órgãos.<sup>[50]</sup> Uma empresa de suplementos, Momentous, descontinuou a Fadogia em 2024 devido a pesquisas insuficientes e preocupações de segurança.<sup>[50]</sup> É aconselhável evitar o uso durante a gravidez e amamentação devido ao conhecimento insuficiente sobre seus efeitos.<sup>[6]</sup></p>
+                <p class="mb-2">A pesquisa sobre a Fadogia Agrestis é preliminar, com estudos limitados em humanos, apesar do uso tradicional promissor e dos estudos em animais.<sup>[50]</sup> A falta de padronização e dados de segurança a longo prazo a torna uma opção mais experimental.<sup>[50]</sup> A comparação com Tongkat Ali <sup>[50]</sup> destaca que, embora ambas sejam usadas para fins semelhantes, o Tongkat Ali possui uma base científica mais sólida e um perfil de segurança mais estabelecido. O usuário deve abordar a Fadogia Agrestis com cautela, dada a natureza experimental e as incertezas de segurança.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Moringa Oleífera (Moringa oleifera)</h3>
+                <p class="mb-2">A <i>Moringa oleifera</i> é uma árvore nativa do Norte da Índia, utilizada em remédios herbais tradicionais por milhares de anos. Quase todas as partes da árvore, incluindo a casca, vagens e folhas, são consumidas ou usadas em medicinas herbais tradicionais.<sup>[1]</sup> Pesquisadores identificaram mais de 90 compostos vegetais bioativos na <i>Moringa oleifera</i> que podem oferecer proteção contra estresse oxidativo, inflamação, fungos e câncer.<sup>[1]</sup></p>
+                <p class="mb-2">A <i>Moringa oleifera</i> é rica em antioxidantes, como flavonoides, fenólicos, carotenoides e ácido ascórbico, que combatem os radicais livres no corpo, protegendo contra o estresse oxidativo.<sup>[1]</sup> Pode ajudar a reduzir os níveis de açúcar no sangue, o que é crucial para o manejo do diabetes e a redução do risco de doenças cardíacas.<sup>[1]</sup> Pesquisas indicam que a <i>Moringa oleifera</i> pode possuir propriedades anti-hiperlipidêmicas, potencialmente ajudando a reduzir o colesterol e os triglicerídeos.<sup>[1]</sup> A inflamação crônica pode levar a condições como doenças cardíacas e câncer. Vários compostos na <i>Moringa oleifera</i> podem ter propriedades anti-inflamatórias, incluindo fenóis, alcaloides, flavonoides, carotenoides, β-sitosterol, vanilina e moringina.<sup>[1]</sup></p>
+                <p class="mb-2">As folhas de Moringa são uma excelente fonte de vitaminas e minerais. Uma xícara (21 gramas) de folhas frescas picadas contém 13 calorias, 2g de proteína, 19% da RDA de Vitamina B6, 12% de Vitamina C, 11% de Ferro e Riboflavina (B2), 9% de Vitamina A e 8% de Magnésio.<sup>[1]</sup> Em países ocidentais, as folhas secas de Moringa são vendidas como suplementos dietéticos em pó ou cápsulas.<sup>[1]</sup> Em países em desenvolvimento, a <i>Moringa oleifera</i> pode ser uma fonte vital de muitos nutrientes essenciais.<sup>[1]</sup> No entanto, as folhas de Moringa também podem conter altos níveis de antinutrientes, como oxalato e fitato, que podem reduzir a absorção de minerais e proteínas.<sup>[1]</sup></p>
+                <p class="mb-2">Estudos em humanos sobre os efeitos a longo prazo da Moringa são limitados.<sup>[1]</sup> Uma revisão de 2022 não relatou efeitos adversos em humanos, mas outra revisão recomenda não exceder 70 mg por dia para prevenir o acúmulo de toxinas.<sup>[1]</sup></p>
+                <p class="mb-2">Uma revisão de 2021 observa que a <i>Moringa oleifera</i> pode não ser segura para gestantes e pode interagir com medicamentos usados para tratar diabetes, pressão arterial e distúrbios da tireoide.<sup>[1]</sup> É crucial consultar um profissional de saúde antes de tomar <i>Moringa oleifera</i>, especialmente se houver uma condição de saúde subjacente.<sup>[1]</sup></p>
+                <p class="mb-2">As fontes não fornecem informações sobre o impacto direto da <i>Moringa oleifera</i> na energia ou fadiga.<sup>[1]</sup> Embora seja um suplemento nutricionalmente denso e com propriedades anti-inflamatórias e antioxidantes, o que pode contribuir para o bem-estar geral e, indiretamente, para a disposição, não há evidências diretas de que impulsione a energia ou o ganho de massa muscular de forma significativa para os objetivos do usuário.</p>
+
+                <h2 class="text-xl font-bold mb-3 highlight-text">III. Combinações Potenciais e Melhores Horários para Consumo</h2>
+                <p class="mb-2">A sinergia entre diferentes ervas e raízes pode otimizar os benefícios para os objetivos de ganho de massa muscular, energia e controle de fadiga e estresse. O horário de consumo também é um fator importante para maximizar a eficácia.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">A. Combinações Potenciais para Ganho de Massa Muscular, Energia e Disposição</h3>
+                <ul class="list-disc list-inside mb-2">
+                    <li><b>Ashwagandha e Feno Grego:</b> Ambos são associados ao aumento da testosterona e à melhoria da força muscular e desempenho atlético.<sup>[19, 20, 21, 24, 25]</sup> A combinação pode oferecer um suporte mais robusto para o crescimento muscular e a vitalidade geral. A Ashwagandha pode ajudar na recuperação e no gerenciamento do estresse pós-treino, enquanto o Feno Grego pode auxiliar na força e resistência durante o exercício.</li>
+                    <li><b>Tongkat Ali e Ashwagandha:</b> Ambos são adaptógenos que podem ajudar a gerenciar o estresse e a fadiga, o que é crucial para a recuperação e o desempenho atlético.<sup>[5, 19, 20, 21]</sup> O Tongkat Ali é promissor para a testosterona <sup>[5]</sup>, enquanto a Ashwagandha tem evidências para o ganho de massa e força muscular.<sup>[19, 20, 21]</sup> Uma combinação pode oferecer um suporte abrangente para os objetivos do usuário.</li>
+                    <li><b>Maca Peruana Preta e Ginseng Coreano:</b> A Maca é um adaptógeno que pode aumentar a energia e a resistência indiretamente, através do controle do estresse.<sup>[26]</sup> O Ginseng Coreano também é um adaptógeno que pode apoiar a energia, o foco e a fadiga.<sup>[2, 18]</sup> Juntos, podem oferecer um impulso de energia e foco para o treino, além de suporte adaptogênico.</li>
+                    <li><b>Pó de Beterraba (suco) e Mel:</b> O suco de beterraba (com seu nitrato) melhora o fluxo sanguíneo e a oxigenação muscular, otimizando o desempenho e reduzindo a fadiga durante o exercício.<sup>[13, 14]</sup> O mel fornece uma fonte de carboidratos de liberação rápida e sustentada, ideal para energia durante e após o treino, auxiliando na reposição de glicogênio e na recuperação muscular.<sup>[15, 16]</sup> A combinação pode ser um excelente pré-treino ou intra-treino para otimizar o desempenho e a recuperação.</li>
+                    <li><b>Cogumelo Maitake e Cogumelo Shiitake:</b> Ambos os cogumelos oferecem suporte imunológico e propriedades antioxidantes.<sup>[39, 40, 41, 43, 44, 45]</sup> O Shiitake é uma excelente fonte de proteínas e aminoácidos essenciais para o crescimento muscular e redução da fadiga.<sup>[45]</sup> O Maitake, como adaptógeno, pode ajudar a reduzir a fadiga e melhorar os níveis de energia.<sup>[39]</sup> Juntos, podem fortalecer a imunidade, apoiar a recuperação e fornecer nutrientes essenciais para o desenvolvimento muscular.</li>
+                </ul>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">B. Melhores Horários para Consumo</h3>
+                <p class="mb-2">O momento da ingestão pode influenciar a eficácia de cada suplemento:</p>
+                <ul class="list-disc list-inside mb-2">
+                    <li><b>Pré-Treino (30-180 minutos antes):</b>
+                        <ul class="list-disc list-inside ml-4">
+                            <li><b>Pó de Beterraba (suco):</b> Para otimizar o óxido nítrico e o fluxo sanguíneo, o suco de beterraba (ou seu equivalente em pó) deve ser consumido 90 a 180 minutos antes do exercício.<sup>[13, 14]</sup></li>
+                            <li><b>Mel:</b> Pode ser consumido antes do treino como fonte de energia rápida e sustentada.<sup>[15]</sup></li>
+                            <li><b>Ginseng Coreano:</b> Pode ser tomado antes do exercício para apoiar a energia e a resistência.<sup>[53]</sup></li>
+                            <li><b>Maca Peruana Preta:</b> Pode ser tomada para um impulso de energia e resistência.<sup>[54]</sup></li>
+                        </ul>
+                    </li>
+                    <li><b>Durante o Treino:</b>
+                        <ul class="list-disc list-inside ml-4">
+                            <li><b>Mel:</b> Pode ser utilizado para manter os níveis de energia e repor o glicogênio durante sessões de exercício prolongadas.<sup>[15, 16]</sup></li>
+                        </ul>
+                    </li>
+                    <li><b>Pós-Treino (imediatamente ou até 30 minutos depois):</b>
+                        <ul class="list-disc list-inside ml-4">
+                            <li><b>Mel:</b> É ideal para a reposição de glicogênio muscular e recuperação, especialmente quando combinado com uma fonte de proteína.<sup>[16]</sup></li>
+                            <li><b>Feno Grego:</b> Para recuperação pós-exercício e suporte à massa corporal magra.<sup>[24, 25]</sup></li>
+                            <li><b>Ashwagandha:</b> Pode ajudar na recuperação e na redução da fadiga pós-exercício.<sup>[20]</sup></li>
+                        </ul>
+                    </li>
+                    <li><b>Diariamente / Manutenção (Manhã ou Noite):</b>
+                        <ul class="list-disc list-inside ml-4">
+                            <li><b>Ashwagandha:</b> Pode ser tomada de manhã para gerenciar o estresse ao longo do dia, ou à noite para promover relaxamento e melhorar a qualidade do sono.<sup>[19, 20, 55]</sup></li>
+                            <li><b>Safed Musli:</b> Pode ser misturada com leite morno ou água diariamente para absorção e eficácia.<sup>[7]</sup></li>
+                            <li><b>Ginseng Coreano:</b> Pode ser tomado diariamente para suporte energético e imunológico.<sup>[2, 18]</sup></li>
+                            <li><b>Maca Peruana Preta:</b> Pode ser incorporada diariamente para suporte adaptogênico e de vitalidade.<sup>[26, 27]</sup></li>
+                            <li><b>Catuaba:</b> Pode ser consumida até três vezes ao dia como chá.<sup>[11]</sup></li>
+                            <li><b>Feno Grego:</b> Suplementos devem ser tomados antes ou com uma refeição, idealmente com a refeição de maior teor de carboidratos.<sup>[24]</sup></li>
+                            <li><b>Cogumelos (Maitake, Shiitake):</b> Podem ser incorporados diariamente para suporte imunológico e nutricional.<sup>[39, 44, 45]</sup></li>
+                            <li><b>Psyllium:</b> Pode ser tomado diariamente para constipação crônica, geralmente antes de uma refeição com bastante água.<sup>[29, 30]</sup></li>
+                            <li><b>Moringa Oleífera:</b> Pode ser adicionada à alimentação diariamente como suplemento nutricional.<sup>[1]</sup></li>
+                            <li><b>Tongkat Ali:</b> Doses diárias de 200-400 mg.<sup>[50]</sup></li>
+                            <li><b>Fadogia Agrestis:</b> Doses diárias de 425-850 mg de pó bruto.<sup>[50]</sup></li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h2 class="text-xl font-bold mb-3 highlight-text">IV. Ganhos Esperados com Foco em Objetivos Específicos</h2>
+                <p class="mb-2">Os ganhos esperados com o uso dessas ervas e raízes devem ser avaliados com base nas evidências científicas disponíveis, distinguindo entre benefícios diretos e indiretos para os objetivos do usuário.</p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">A. Ganho de Massa Muscular Rápido e Força</h3>
+                <ul class="list-disc list-inside mb-2">
+                    <li><b>Ashwagandha:</b> Existem estudos que indicam que a suplementação com Ashwagandha pode levar a ganhos significativos na massa e força muscular, especialmente quando combinada com treinamento de resistência.<sup>[19, 20, 21]</sup></li>
+                    <li><b>Feno Grego:</b> Alguns estudos sugerem que o Feno Grego pode melhorar a força muscular, a resistência e a massa corporal magra em conjunto com o treinamento de resistência, embora a evidência sobre o aumento direto da testosterona seja mista.<sup>[24, 25]</sup></li>
+                    <li><b>Tongkat Ali:</b> Pesquisas preliminares indicam que o Tongkat Ali pode aumentar a força muscular e a massa muscular, embora mais estudos sejam necessários para confirmar esses efeitos.<sup>[5]</sup></li>
+                    <li><b>Cogumelo Shiitake:</b> É uma excelente fonte de proteínas e aminoácidos essenciais, incluindo leucina, que é crucial para o crescimento muscular e o desempenho atlético.<sup>[45]</sup> Embora não seja um impulsionador direto de massa muscular, fornece os blocos construtores necessários.</li>
+                    <li><b>Safed Musli:</b> É frequentemente utilizada para promover o desenvolvimento e reparo muscular e para apoiar o crescimento muscular e a recuperação em rotinas de musculação.<sup>[7]</sup> No entanto, a evidência científica em humanos é limitada.<sup>[8]</sup></li>
+                    <li><b>Fadogia Agrestis:</b> É utilizada para apoiar a construção muscular, mas mais evidências são necessárias para classificar sua eficácia em humanos.<sup>[6]</sup></li>
+                </ul>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">B. Energia e Disposição</h3>
+                <ul class="list-disc list-inside mb-2">
+                    <li><b>Ashwagandha:</b> Contribui para a vitalidade geral ao reduzir o estresse e melhorar o sono, o que indiretamente aumenta a energia e a disposição.<sup>[19, 20, 21]</sup></li>
+                    <li><b>Ginseng Coreano:</b> Pode apoiar a energia e o foco, e alguns estudos indicam melhorias no desempenho físico e na redução da fadiga.<sup>[2, 18]</sup></li>
+                    <li><b>Mel:</b> Fornece uma fonte de energia rápida e sustentada, ideal para manter a disposição durante atividades físicas intensas.<sup>[15, 16]</sup></li>
+                    <li><b>Maca Peruana Preta:</b> Como adaptógeno, pode aumentar indiretamente a energia e a resistência ao apoiar a resposta do corpo ao estresse.<sup>[26]</sup></li>
+                    <li><b>Catuaba:</b> É utilizada tradicionalmente para energia, resistência e vitalidade geral, e para revigorar o corpo em momentos de fadiga ocasional.<sup>[11]</sup></li>
+                    <li><b>Tongkat Ali:</b> Pode ajudar a reduzir a fadiga e melhorar a resistência, auxiliando o corpo a usar a energia de forma mais eficiente.<sup>[5]</sup></li>
+                    <li><b>Cogumelo Maitake:</b> Como adaptógeno, pode ajudar a reduzir a fadiga e melhorar os níveis de energia.<sup>[39]</sup></li>
+                    <li><b>Cogumelo Shiitake:</b> Contém vitaminas do complexo B e cobre, que são essenciais para a produção de energia e metabolismo.<sup>[45]</sup></li>
+                </ul>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">C. Controle de Fadiga e Estresse</h3>
+                <ul class="list-disc list-inside mb-2">
+                    <li><b>Ashwagandha:</b> É amplamente reconhecida por seus efeitos redutores de estresse, diminuindo os níveis de cortisol, e por melhorar a qualidade do sono e reduzir a fadiga.<sup>[19, 20, 21, 22]</sup></li>
+                    <li><b>Ginseng Coreano:</b> Classificado como adaptógeno, ajuda o corpo a lidar com o estresse e pode melhorar a fadiga, incluindo a relacionada ao câncer e a fadiga crônica.<sup>[18]</sup></li>
+                    <li><b>Maca Peruana Preta:</b> Como adaptógeno, ajuda o corpo a se adaptar e lidar com o estresse, o que pode indiretamente aumentar a resiliência à fadiga.<sup>[26]</sup></li>
+                    <li><b>Tongkat Ali:</b> Pode ajudar a reduzir os hormônios do estresse e diminuir a ansiedade, contribuindo para um melhor controle da fadiga.<sup>[5]</sup></li>
+                    <li><b>Cogumelo Maitake:</b> Como adaptógeno, ajuda o corpo a se adaptar ao estresse e a restaurar o equilíbrio, o que pode reduzir a fadiga e melhorar o bem-estar geral.<sup>[39]</sup></li>
+                    <li><b>Catuaba:</b> É utilizada em folk traditions para apoiar a resiliência e revigorar o corpo durante períodos de fadiga ocasional.<sup>[11]</sup></li>
+                    <li><b>Safed Musli:</b> É considerada um potente adaptógeno que ajuda o corpo a se ajustar ao estresse e a recuperar o equilíbrio, sendo eficaz na redução da fadiga e fraqueza.<sup>[7]</sup></li>
+                </ul>
+
+                <h2 class="text-xl font-bold mb-3 highlight-text">V. Conclusões e Recomendações</h2>
+                <p class="mb-2">A análise das raízes e ervas listadas revela um espectro de potenciais benefícios para os objetivos de ganho de massa muscular, energia e controle de fadiga e estresse. Contudo, a qualidade e a robustez das evidências científicas variam consideravelmente entre os suplementos.</p>
+                <p class="mb-2">Para <b>ganho de massa muscular e força</b>, a <b>Ashwagandha</b> e o <b>Feno Grego</b> apresentam as evidências mais promissoras, especialmente quando combinados com treinamento de resistência.<sup>[19, 20, 21, 24, 25]</sup> O <b>Tongkat Ali</b> também mostra potencial, mas com ressalvas significativas sobre a segurança a longo prazo e a contaminação.<sup>[5]</sup> O <b>Cogumelo Shiitake</b>, embora não seja um impulsionador direto, é uma excelente fonte de proteínas e aminoácidos essenciais que são fundamentais para o crescimento e reparo muscular.<sup>[45]</sup></p>
+                <p class="mb-2">Para <b>energia e disposição</b>, o <b>Mel</b> destaca-se como uma fonte de carboidratos de absorção otimizada para desempenho e recuperação.<sup>[15, 16]</sup> O <b>Pó de Beterraba</b> (ou suco), através do óxido nítrico, é altamente recomendado para melhorar a resistência e reduzir a fadiga durante o exercício.<sup>[13, 14]</sup> <b>Ashwagandha</b>, <b>Ginseng Coreano</b> e <b>Maca Peruana Preta</b> atuam como adaptógenos, contribuindo para a energia e disposição ao otimizar a resposta do corpo ao estresse e à fadiga.<sup>[19, 20, 26, 39]</sup></p>
+                <p class="mb-2">No <b>controle de fadiga e estresse</b>, a <b>Ashwagandha</b> é a mais bem estudada e eficaz, com capacidade comprovada de reduzir o cortisol e melhorar o sono.<sup>[19, 20, 21, 22]</sup> O <b>Ginseng Coreano</b>, <b>Maca Peruana Preta</b>, <b>Tongkat Ali</b> e <b>Cogumelo Maitake</b> também oferecem suporte adaptogênico valioso para mitigar o estresse e a fadiga.<sup>[5, 18, 26, 39]</sup></p>
+
+                <h3 class="text-lg font-bold mb-2 highlight-text">Recomendações Acionáveis:</h3>
+                <ol class="list-decimal list-inside mb-2">
+                    <li><b>Priorize Suplementos com Evidência Robusta:</b> Para ganho de massa muscular e força, considere <b>Ashwagandha</b> e <b>Feno Grego</b> como as opções mais promissoras, sempre em conjunto com um programa de treinamento de resistência adequado.</li>
+                    <li><b>Otimize a Energia e Recuperação com Carboidratos Inteligentes:</b> Utilize <b>Mel</b> como fonte de energia e para reposição de glicogênio pós-treino, idealmente combinado com uma fonte de proteína. O <b>Pó de Beterraba</b> (ou suco) é altamente eficaz para melhorar o desempenho durante o exercício, com consumo estratégico pré-treino.</li>
+                    <li><b>Gerencie o Estresse e a Fadiga para Melhor Recuperação:</b> A <b>Ashwagandha</b> é fundamental para o controle do estresse e a melhoria da qualidade do sono, o que impacta diretamente a recuperação e a disposição. O <b>Ginseng Coreano</b> e a <b>Maca Peruana Preta</b> podem complementar este suporte adaptogênico.</li>
+                    <li><b>Cautela com Evidências Limitadas:</b> Suplementos como <b>Safed Musli</b>, <b>Catuaba</b> e <b>Fadogia Agrestis</b> carecem de evidências científicas robustas em humanos para apoiar suas alegações de eficácia e segurança para os objetivos do usuário. Seu uso deve ser evitado ou realizado com extrema cautela e sob supervisão profissional. O <b>Tribulus Terrestris</b> não demonstrou eficácia para ganho de massa muscular ou aumento de testosterona em humanos e, portanto, não é recomendado para esses fins.</li>
+                    <li><b>Atenção às Interações e Efeitos Colaterais:</b> Muitos desses suplementos podem interagir com medicamentos (especialmente para diabetes, pressão arterial e coagulação sanguínea) ou ter efeitos colaterais. É imperativo que o usuário consulte um profissional de saúde qualificado (médico, nutricionista esportivo) antes de iniciar qualquer regime de suplementação, especialmente se houver condições de saúde preexistentes ou uso de outros medicamentos.</li>
+                    <li><b>Qualidade do Produto:</b> Devido à falta de regulamentação rigorosa para suplementos herbais, procure produtos de marcas respeitáveis que ofereçam testes de terceiros (como NSF International ou USP) para garantir pureza, potência e ausência de contaminantes.</li>
+                </ol>
+
+                <h2 class="text-xl font-bold mb-3 highlight-text">VI. Referências</h2>
+                <ol class="list-decimal list-inside">
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Moringa oleifera.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Asian Ginseng.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Fennel.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Burdock.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Tongkat Ali.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Fadogia Agrestis.</li>
+                    <li>Deep Ayurveda. (n.d.). Safed Musli Benefits.</li>
+                    <li>RxList. (2023). Safed Musli.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Ginkgo.</li>
+                    <li>WebMD. (n.d.). Ginkgo Biloba: Uses, Side Effects, Interactions.</li>
+                    <li>Deep Ayurveda. (n.d.). Catuaba Benefits.</li>
+                    <li>RxList. (2023). Catuaba.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Beetroot Juice.</li>
+                    <li>WebMD. (n.d.). Beetroot Juice: Health Benefits, Uses, Side Effects.</li>
+                    <li>WebMD. (n.d.). Honey: Health Benefits, Uses, Side Effects.</li>
+                    <li>Deep Ayurveda. (n.d.). Honey Benefits for Athletes.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Tribulus Terrestris.</li>
+                    <li>WebMD. (n.d.). Panax Ginseng: Uses, Side Effects, Interactions.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Ashwagandha.</li>
+                    <li>WebMD. (n.d.). Ashwagandha: Uses, Side Effects, Interactions.</li>
+                    <li>Deep Ayurveda. (n.d.). Ashwagandha Benefits.</li>
+                    <li>Examine.com. (n.d.). Ashwagandha.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Fenugreek.</li>
+                    <li>WebMD. (n.d.). Fenugreek: Uses, Side Effects, Interactions.</li>
+                    <li>Examine.com. (n.d.). Fenugreek.</li>
+                    <li>Deep Ayurveda. (n.d.). Black Maca Benefits.</li>
+                    <li>WebMD. (n.d.). Maca: Uses, Side Effects, Interactions.</li>
+                    <li>WebMD. (n.d.). Fennel: Health Benefits, Uses, Side Effects.</li>
+                    <li>WebMD. (n.d.). Psyllium: Health Benefits, Uses, Side Effects.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Psyllium.</li>
+                    <li>Examine.com. (n.d.). Psyllium.</li>
+                    <li>Mayo Clinic. (n.d.). Psyllium (Oral Route).</li>
+                    <li>Deep Ayurveda. (n.d.). Malva Benefits.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Mallow.</li>
+                    <li>WebMD. (n.d.). Mallow: Uses, Side Effects, Interactions.</li>
+                    <li>Examine.com. (n.d.). Mallow.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Damiana.</li>
+                    <li>WebMD. (n.d.). Damiana: Uses, Side Effects, Interactions.</li>
+                    <li>Deep Ayurveda. (n.d.). Maitake Mushroom Benefits.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Maitake Mushroom.</li>
+                    <li>WebMD. (n.d.). Maitake Mushroom: Health Benefits, Uses, Side Effects.</li>
+                    <li>Examine.com. (n.d.). Maitake Mushroom.</li>
+                    <li>NIH National Center for Complementary and Integrative Health. (2023). Shiitake Mushroom.</li>
+                    <li>WebMD. (n.d.). Shiitake Mushroom: Health Benefits, Uses, Side Effects.</li>
+                    <li>Deep Ayurveda. (n.d.). Shiitake Mushroom Benefits.</li>
+                    <li>RxList. (2023). Shiitake Mushroom.</li>
+                    <li>WebMD. (n.d.). Burdock Root: Health Benefits, Uses, Side Effects.</li>
+                    <li>RxList. (2023). Burdock.</li>
+                    <li>Examine.com. (n.d.). Burdock Root.</li>
+                    <li>Examine.com. (n.d.). Tongkat Ali.</li>
+                    <li>Deep Ayurveda. (n.d.). Tongkat Ali Benefits.</li>
+                    <li>WebMD. (n.d.). Tongkat Ali: Uses, Side Effects, Interactions.</li>
+                    <li>WebMD. (n.d.). Korean Ginseng: Uses, Side Effects, Interactions.</li>
+                    <li>WebMD. (n.d.). Maca: Uses, Side Effects, Interactions.</li>
+                    <li>WebMD. (n.d.). Ashwagandha: Uses, Side Effects, Interactions.</li>
+                </ol>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center py-6 px-4">
+        <p>As informações neste infográfico são para fins educacionais e não substituem o aconselhamento médico profissional.</p>
+        <p class="text-sm text-gray-400 mt-2">Sempre consulte um médico ou nutricionista antes de iniciar qualquer regime de suplementação.</p>
+    </footer>
+    
+    <script>
+        Chart.register(ChartDataLabels);
+
+        const colorPalette = {
+            primary: '#005f73',
+            secondary: '#0a9396',
+            accent: '#e9d8a6',
+            text: '#001219',
+            positive: 'rgba(10, 147, 150, 0.6)',
+            neutral: 'rgba(233, 216, 166, 0.6)',
+            negative: 'rgba(174, 32, 18, 0.6)'
+        };
+
+        function wrapLabel(str, maxLen = 16) {
+            if (str.length <= maxLen) {
+                return str;
+            }
+            const words = str.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + word).length > maxLen) {
+                    lines.push(currentLine.trim());
+                    currentLine = '';
+                }
+                currentLine += word + ' ';
+            }
+            lines.push(currentLine.trim());
+            return lines;
+        }
+
+        const tooltipTitleCallback = (tooltipItems) => {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            }
+            return label;
+        };
+        
+        const defaultChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: colorPalette.text,
+                        font: {
+                           family: "'Poppins', sans-serif"
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    },
+                    titleFont: { family: "'Poppins', sans-serif" },
+                    bodyFont: { family: "'Poppins', sans-serif" }
+                }
+            },
+            scales: {
+                x: {
+                    ticks: { color: colorPalette.text, font: { family: "'Poppins', sans-serif" } },
+                    grid: { display: false }
+                },
+                y: {
+                    ticks: { color: colorPalette.text, font: { family: "'Poppins', sans-serif" } },
+                    grid: { color: '#e0e0e0' }
+                }
+            }
+        };
+
+        const donutChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    display: true,
+                    position: 'bottom',
+                    labels: {
+                        color: colorPalette.text,
+                        font: {
+                            family: "'Poppins', sans-serif"
+                        }
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    },
+                    titleFont: { family: "'Poppins', sans-serif" },
+                    bodyFont: { family: "'Poppins', sans-serif" }
+                },
+                datalabels: {
+                    formatter: (value, ctx) => {
+                        let sum = 0;
+                        let dataArr = ctx.chart.data.datasets[0].data;
+                        dataArr.map(data => {
+                            sum += data;
+                        });
+                        let percentage = (value * 100 / sum).toFixed(0) + '%';
+                        return percentage;
+                    },
+                    color: '#fff',
+                    font: {
+                        weight: 'bold',
+                        family: "'Poppins', sans-serif"
+                    }
+                }
+            }
+        };
+
+        function createChart(ctx, type, data, options) {
+            new Chart(ctx, { type, data, options });
+        }
+        
+        document.addEventListener('DOMContentLoaded', () => {
+
+            const evidenceData = {
+                labels: [wrapLabel('Ashwagandha'), wrapLabel('Pó de Beterraba'), wrapLabel('Mel'), wrapLabel('Ginseng Coreano'), wrapLabel('Tongkat Ali'), wrapLabel('Feno Grego'), wrapLabel('Maca Peruana Preta'), wrapLabel('Cogumelo Shiitake'), wrapLabel('Safed Musli'), wrapLabel('Fadogia Agrestis'), wrapLabel('Tribulus Terrestris')],
+                datasets: [{
+                    label: 'Nível de Evidência (0-10)',
+                    data: [9.5, 9, 8.5, 8, 7.5, 7, 6.5, 6, 4, 3, 2],
+                    backgroundColor: [colorPalette.positive, colorPalette.positive, colorPalette.positive, colorPalette.positive, colorPalette.neutral, colorPalette.neutral, colorPalette.neutral, colorPalette.neutral, colorPalette.negative, colorPalette.negative, colorPalette.negative],
+                    borderColor: colorPalette.primary,
+                    borderWidth: 1
+                }]
+            };
+            const evidenceCtx = document.getElementById('evidenceChart').getContext('2d');
+            createChart(evidenceCtx, 'bar', evidenceData, { ...defaultChartOptions, indexAxis: 'y', scales: { y: { ticks: { autoSkip: false } } }});
+
+            const ashwagandhaCtx = document.getElementById('ashwagandhaChart').getContext('2d');
+            createChart(ashwagandhaCtx, 'doughnut', {
+                labels: ['Aumento de Força', 'Outros Fatores'],
+                datasets: [{ data: [35, 65], backgroundColor: [colorPalette.primary, '#e0e0e0'], borderWidth: 0 }]
+            }, donutChartOptions);
+
+            const fenugreekCtx = document.getElementById('fenugreekChart').getContext('2d');
+            createChart(fenugreekCtx, 'doughnut', {
+                labels: ['Melhora na Massa Magra', 'Outros Fatores'],
+                datasets: [{ data: [25, 75], backgroundColor: [colorPalette.secondary, '#e0e0e0'], borderWidth: 0 }]
+            }, donutChartOptions);
+
+            const tongkatCtx = document.getElementById('tongkatChart').getContext('2d');
+            createChart(tongkatCtx, 'doughnut', {
+                labels: ['Aumento de Testosterona', 'Outros Fatores'],
+                datasets: [{ data: [20, 80], backgroundColor: [colorPalette.accent, '#e0e0e0'], borderWidth: 0 }]
+            }, donutChartOptions);
+
+            const honeyCtx = document.getElementById('honeyChart').getContext('2d');
+            createChart(honeyCtx, 'line', {
+                labels: ['0min', '15min', '30min', '45min', '60min', '75min'],
+                datasets: [{
+                    label: 'Energia do Mel',
+                    data: [0, 50, 80, 75, 65, 50],
+                    borderColor: colorPalette.primary,
+                    backgroundColor: 'rgba(0, 95, 115, 0.2)',
+                    fill: true,
+                    tension: 0.4
+                }, {
+                    label: 'Energia de Açúcar Simples',
+                    data: [0, 90, 40, 20, 10, 5],
+                    borderColor: '#9e9e9e',
+                    backgroundColor: 'rgba(158, 158, 158, 0.2)',
+                    fill: true,
+                    tension: 0.4
+                }]
+            }, defaultChartOptions);
+
+            const adaptogenCtx = document.getElementById('adaptogenChart').getContext('2d');
+            createChart(adaptogenCtx, 'radar', {
+                labels: ['Redução de Cortisol', 'Melhora do Sono', 'Energia/Anti-Fadiga', 'Melhora do Humor', 'Suporte à Libido'],
+                datasets: [
+                    { label: 'Ashwagandha', data: [9, 8, 7, 7, 8], fill: true, backgroundColor: 'rgba(0, 95, 115, 0.2)', borderColor: colorPalette.primary, pointBackgroundColor: colorPalette.primary },
+                    { label: 'Ginseng Coreano', data: [6, 5, 9, 8, 7], fill: true, backgroundColor: 'rgba(10, 147, 150, 0.2)', borderColor: colorPalette.secondary, pointBackgroundColor: colorPalette.secondary },
+                    { label: 'Tongkat Ali', data: [7, 6, 8, 7, 9], fill: true, backgroundColor: 'rgba(233, 216, 166, 0.4)', borderColor: colorPalette.accent, pointBackgroundColor: colorPalette.accent }
+                ]
+            }, { ...defaultChartOptions, scales: { r: { angleLines: { color: '#ccc' }, grid: { color: '#ddd' }, pointLabels: { font: { size: 10, family: "'Poppins', sans-serif" }, color: colorPalette.text }, ticks: { backdropColor: '#f8f9fa', color: colorPalette.text } } } });
+
+            document.getElementById('toggle-theoretical-reference').addEventListener('click', function() {
+                const content = document.getElementById('theoretical-content');
+                content.classList.toggle('hidden');
+                if (content.classList.contains('hidden')) {
+                    this.textContent = 'Expandir Referencial Teórico';
+                } else {
+                    this.textContent = 'Recolher Referencial Teórico';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
